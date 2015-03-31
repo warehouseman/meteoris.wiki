@@ -1,0 +1,446 @@
+![](http://i.imgur.com/bcJ4uxO.png)
+
+​# Introduction
+
+Meteoris is a Realtime Javascript Boilerplate and Code
+Generator based on Meteor Js framework v1.0. It helps you structure your
+Meteor Js apps and includes many useful packages.
+
+Why Use Meteoris
+
+-   Generate your apps on the fly using Meteoris UI Generator . No more
+    command prompt to generate basic SCRUD (Search, Create, Read, Update
+    and Delete) code!
+-   Generate Role Base Access Control without any coding!
+-   Looking for MVC/MVVM/MVP boilerplate for meteor v.1.0.x+?
+-   Tired of installing required packages/plugin and searching for the
+    best packages?
+-   Want a standard way to structure all of your Meteor projects so
+    they're consistent every time?
+-   Confused or don't have the time to learn about what’s new in the
+    latest meteor version?
+
+Folder Structure
+
+Meteoris using standard meteor folder structure, with just little
+modification.
+
+client/                 \# Client folder
+
+    assets/             \# Packages with global variable
+
+    configs/            \# Configuration files on the client
+
+    css/                \# Css files
+
+    templates/          \# Custom your template here
+
+    views/              \# Your views files
+
+        backend/        \# Backend view pages
+
+        frontend/       \# Frontend view pages
+
+lib/                    \# Executed both from client/server
+
+    applications/       \# framework base classes
+
+    collections/        \# Your collection files
+
+    controllers/        \# Your controllers files
+
+        backend/        \# Backend Controllers logical
+
+        frontend/       \# Frontend Controllers logical
+
+    router.js           \# Your routing location
+
+public/                 \# Your images or file
+
+server/                 \# Server folder
+
+​2. Meteoris Documentation
+
+        Before using Meteoris, make sure You have basic knowledge about
+Meteor. In this documentation, we'll assume that You are already
+understand the basic of Meteor.
+
+Installation
+
+​1. Before using Meteoris, make sure You have installed Meteor v.1.0+.
+To install Meteor, simply run this command:
+
+ curl https://install.meteor.com | /bin/sh  
+
+​2. Git clone this repo:
+
+ git clone https://github.com/radiegtya/meteoris.git yourProjectName  
+
+​3. Change directory to your app, then just run: NOTE: why sudo?
+
+ sudo meteor 
+
+​4. Type this url in Your browser http://localhost:3000 to open the
+demonstration app.
+
+​5. You can login using the basic admin account, and demo account. Use
+email admin@meteoris.me and password admin to logged in as admin, and
+demo@meteoris.me and password demo to logged in as demo. You can also
+register Your own account from registration page.
+
+Mugen - the Meteoris UI Generator
+
+        This documentation originally added by ssteinerX and updated by
+Ega Wachid Radiegtya. The really cool thing about Meteoris is the
+ability to generate basic CRUDSS (Create, Read, Update, Delete, Sorting
+and Searching) code on the fly with nice and simple user interface.
+
+Now, for what Meteoris does that's cool...
+
+Go to:
+
+    http://localhost:3000/mugen
+
+or just access this menu
+
+![](images/image04.png)
+
+        This is the Meteoris UI Generator or called Mugen. It will
+generate a complete(ish) set of files for a new model, just by entering
+the field information and pressing the "Generate" button.
+
+NOTE: mugen is not a two-way tool. It generates the code, then forgets
+everything about your data structure. An improvement, obviously, would
+be to store field data so as to be able to go back and regenerate the
+files with an updated data structure.
+
+Mugen - Configuration for Development and Production Environment
+
+        Mugen is a code generator tools for development environment. It
+will be very dangerous if it was able to use in production environment,
+because Your User will be able to generate code too. So You can activate
+or deactivate mugen by going to
+"lib/applications/meteoris/configs/config.js" and set "activateMugen"
+variable to false on production.
+
+![](images/image21.png)
+
+        Now You can see that mugen menu just disappear and You can't
+access mugen anymore.
+
+![](images/image22.png)
+
+Mugen - Default Generated User
+
+        Meteoris already have two generated basic user for You. it was
+admin and demo (it has been mentioned on installation section part 5).
+To see the users list, You can login using admin from the login page.
+
+![](images/image23.png)
+
+        Then go to the user menu to see the list of the user. Of course
+You can also insert, update and remove user here when logged in as admin
+(because demo or basic user doesn't have privilage to access user menu).
+
+![](images/image06.png)
+
+Mugen - Crudss Generator
+
+        The Meteoris coolest feature is the CRUDSS generator UI called
+Mugen. You can accessing it from "localhost:3000/mugen". You can also
+access it from mugen/crudss generator menu.
+
+![](images/image04.png)
+
+        To make You easily understand how to use it, I'll give example
+in real world usage. I'll make two collections which are "Jobs" and
+"Employees". The table structure will be like this, which mean Jobs has
+many Employees.
+
+![](images/image10.png)
+
+        I am using lower case (jobs/employees) for the table/collection
+name, but in the collection/model code it will be title case
+(Jobs/Employees). For now I'll generate the Jobs collection first, the
+schema will be like this.
+
+![](images/image08.png)
+
+        You can see that I fill the collection field with jobs, first
+field name with title, first field type with String, I check the
+required field, so user must fill the title, blank first label field,
+blank belongs to collection field, and blank relation key field.
+
+Look at the table below, there You can see that it will generated the
+code to some directory in clients/routers/jobs.js etc. Of course You can
+also choose which one will be generated. Is it the router, views,
+collections, controllers or server. In this documentation I'll just
+generate it all with clicking generate button. To access the generated
+code, go to "http://localhost:3000/jobs", Awesome! Your code just
+successfully generated. Easy right?
+
+![](images/image14.png)
+
+        You can do CRUDSS action for Jobs there. Here is the example for
+insert/create action (of course with built in validation).
+
+![](images/image35.png)
+
+![](images/image36.png)
+
+        Then Your data successfully inserted and redirect You to the
+view page.
+
+![](images/image37.png)
+
+        You can also try update, remove, search, and sorting (although
+insert, update, and remove action only available for admin user). But
+I'll not explains it here. The next step is generating the "Employees"
+code. To do that simply open up the mugen again and fill the field like
+this.
+
+![](images/image38.png)
+
+        On the above picture, I fill the name, jobId, and birthDate
+field. The name field just like regular input. The jobId field is little
+different here, You can see that I fill the Belongs to collection field
+with "Jobs", it means that jobId are foreign key from table/collection
+Jobs. It just looks like relational db with SQL right? Ok then what
+about relational key. It is the key helpers to display relational join
+field easily when on code (in the next section, I'll give detail
+explanation about this). Now, try to look at the birthDate field type,
+We fill it with "Date" type, so when Mugen generated the code, the form
+will be automatically being datepicker type. Cool eh? If you have
+understand what We fill here, just generate the code.
+
+Congratulation You are now having generated Employees app.
+
+![](images/image41.png)
+
+        Click the insert button, and You will redirected to the insert
+page.
+
+![](images/image42.png)
+
+        Uh oh, look at the form above. You can clearly see that job is
+related to the Jobs collection right? So We must input the jobId instead
+of input it with the job title. So the question is how We fill it? In
+this section We'll just fill it by hardcoded it although this is
+very-very bad idea. To do that, open up your mongoDB tools (here I am
+using robomongo), and search the job that You want to be inserted. Copy
+it and paste it in your job form.
+
+![](images/image43.png)
+
+![](images/image44.png)
+
+        Now We have successfully insert the employee. But job still an
+id, and not the job title itself. It's ok for now.
+
+![](images/image39.png)
+
+        Don't be sad, We can easily fix it Man! Open up Your code and
+let's get our hand a little dirty. note: if You can't write/update Your
+code dont forget to sudo chmod -R 777 it.
+
+        Because We are on http://localhost:3000/employees/index it means
+that We should update the code at
+client/views/employees/index.html looks like at home right? That's is
+also the cool thing about meteoris, the code structure just like Ruby on
+Rails, Phyton, Yii Php Framework, or Laravel Php Framework. So You will
+feel like home.
+
+![](images/image40.png)
+
+        Look at the code above, the job field are still using "jobId" to
+show up the value on the screen. So our job is just change it to
+"job.title".
+
+![](images/image20.png)
+
+        Now Your app should look like this. The job title will be
+displayed correctly instead just an id.
+
+![](images/image17.png)
+
+        Easy right? Don't be confuse, it's not a magic, it just well
+written code. Remember that We have set the relation key before We
+generated the code right? It was the key which We can use to get the
+field at the Jobs collection. So we can easily type
+"relationKey.relationField" which is "job.title" because Jobs collection
+has title field.
+
+![](images/image18.png)
+
+        Don't forget We still have a duty to make Our User don't
+manually insert the id when inserting Employees. So, open up your code
+again at clients/views/employees/\_form.html. (\_form.html here are used
+by insert and update action). The default code will look like this.
+
+![](images/image15.png)
+
+        To make it aligned correctly, just use Your favorite IDE. In
+this documentation I am using Netbeans IDE and just press alt+shift+f,
+then the code will be aligned correctly automatically. Then let's get
+our hand dirty again, change the highlighted code below which is still
+an input text to dropdown list.
+
+![](images/image16.png)
+
+        change the code to dropdown list like the code below.
+
+![](images/image27.png)
+
+        on the above code We can clearly see that we loop through "jobs"
+(\#each jobs). So we need a helper to get the jobs collection. Open up
+"client/view/employees/\_form.js" and add this code.
+
+![](images/image28.png)
+
+                We already get all jobs, so don't forget to change the
+controller with subscribing the jobs collection. In this doc We'll just
+subscribe all Jobs. This is not a good idea though, You better using
+auto completer and subscribe the data only what You need. But it's ok
+for now. Open up "lib/controllers/EmployeesController.js" and add this
+code.
+
+![](images/image25.png)
+
+Ok, now when We look at the form again it will look like this.
+
+![](images/image26.png)
+
+        Cool, now the User able to choose the job easily from dropdown.
+In the next version of meteoris I think I'll update this automatically
+to dropdown, so You don't have to make Your hand dirty again. Anyway
+that's the Code Generator power from Meteoris. Hope You like it.
+
+Meteoris - Role Based Access Control (RBAC)
+
+        Role-based access control (RBAC) is a method of regulating
+access to computer or network resources based on the roles of individual
+users within an enterprise. In this context, access is the ability of an
+individual user to perform a specific task, such as view, create, or
+modify a file. Roles are defined according to job competency, authority,
+and responsibility within the enterprise.
+
+([http://searchsecurity.techtarget.com/definition/role-based-access-control-RBAC](http://www.google.com/url?q=http%3A%2F%2Fsearchsecurity.techtarget.com%2Fdefinition%2Frole-based-access-control-RBAC&sa=D&sntz=1&usg=AFQjCNGhIk-MisjLeOSJ08tBOghQ2q4mwQ)).
+
+        Meteoris comes with this feature in graphical user interface
+rather than code it manually. Of course it will make Your development
+time faster and easier. We'll dive into the basic knowledge about RBAC
+in meteoris.
+
+        Try to logging out from the app, and now We are detected as
+anonymous User by the system. But We are still able to access
+http://localhost:3000/jobs/index right? Not only that, We also able to
+access http://localhost:3000/jobs/view. But when We go to
+http://localhost:3000/jobs/update We'll redirected to 403 or forbidden
+page. It will be the same when We try to access insert and remove
+action.
+
+![](images/image24.png)
+
+        To be able accessing that page, We need to be logged in. We'll
+login again using admin@meteoris.me. Tadaa, we can access the update,
+insert, and remove actions. I hope You already understand the basic
+concept of RBAC from this example.
+
+        Wait, You must be asking me how's that happen? Try to open up
+mugen -\> mugen role collection menu, and You'll see that "jobs" and
+"employees" collection already registered automatically. They were
+registered to Mugen Role Collection right after We generated the code.
+
+![](images/image13.png)
+
+        Now You must be asking me again. How if We don't want to use
+Crudss Generator. We can't have Mugen role collection? Of course You
+can, just manually insert using insert button above, and You are ready
+to go. The Mugen Role Collection basically just a group of collection
+that our application have, and each of them have it's own action. I'll
+describe it more detail later.
+
+        Ok, now We'll describe 3 menu from Mugen Role, which are Role,
+Role Collection, and Role Group. Role collection have been explained
+above. Now We'll explain about Role Group. Before it, take a look at
+Mugen Role Group menu.
+
+![](images/image12.png)
+
+On the above image, We have two default group, @ and admin. @ means the
+logged in user while admin means the administrator or top food chain in
+this app. The last one is Mugen Role Actions, here You can set what
+action from what collection which users in a group can access. Maybe a
+little confusing, so just take look at the image below.
+
+![](images/image11.png)
+
+I think u can easily understand this.
+
+Change User Profile
+
+You can easily change the user profile
+
+first open you meteoris and log in to it
+
+![](images/image09.png)
+
+Click on profile
+
+![](images/image07.png)
+
+You'll see the access still forbidden coz I'm login with user demo, now
+click on the mugen menu and click on role to give access to the user
+demo
+
+![](images/image05.png)
+
+After role is open, you can choose group to give the authentication
+
+![](images/image03.png)
+
+choose @ and choose user and search it, it will respond nothing
+
+![](images/image02.png)
+
+Type on the Add New Action Name and type Profile and save it
+
+![](images/image01.png)
+
+Now you able to access the profile page and you can change your profile
+as you wish.
+
+![](images/image00.png)
+
+Meteoris - Generated Code Review
+
+Why meteoris is good not only for CRUD code but also has a good
+structured code like ruby.
+
+See this example for jobs
+
+![](images/image32.png)
+
+This generated code are:
+
+In the routers
+
+![](images/image34.png)
+
+In the Views
+
+![](images/image33.png)
+
+in the lib/collection
+
+![](images/image30.png)
+
+in the lib/collection/controller
+
+![](images/image29.png)
+
+in the servers
+
+![](images/image31.png)
+
+For more detailed look, You can watch my documentation video.
