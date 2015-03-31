@@ -2,9 +2,7 @@
 
 #Introduction
 
-Meteoris is a Realtime Javascript Boilerplate and Code
-Generator based on Meteor JS Framework v1.0. It gives you a running start for your
-Meteor apps by making use of many of the most recommended packages.
+Meteoris is a Realtime Javascript Boilerplate and Code Generator built on the Meteor JS Framework v1.0. It gives you a running start for your Meteor apps by making use of many of the most recommended packages.
 
 ##Why Use Meteoris
 
@@ -71,19 +69,19 @@ This document addresses the needs of readers who already have some development e
 
         http://localhost:3000
 
-6. To login using the admin and demo accounts, use these credentials: 
+6. To login in to the admin or demo accounts, use these credentials: 
 
     UID | PWD
     --- | ---
     admin@meteoris.me | admin
     demo@meteoris.me | demo
 
-    You can also register your own account from the registration page.
+    You can also establish your own account from the registration page.
 
 
 ## Mugen - the Meteoris UI Generator
 
-Meteoris has an added advantage above the other boilerplate repos you might use.  You can use it to generate basic (Create, Retrieve, Update, Delete, Sort and Search) code from within your application using a simple interface.
+Meteoris has an added advantage above other boilerplate repos you might be invited to use.  It will generate basic (Create, Retrieve, Update, Delete, Sort and Search) code from within your developed application using a simple interface.
 
 Kinda slick, no?
 
@@ -91,14 +89,14 @@ To try it out, either go to `http://localhost:3000/mugen`, or use the menu as sh
 
 ![Starting MuGen](http://i.imgur.com/V5LXRFv.png)
 
-This is the Meteoris UI Generator or called Mugen. It will generate more or less complete files for a new model. You just enter some basic field definitions press the "Generate" button.
+This is the *Meteoris UI Generator* a.k.a Mugen. It will generate a more or less complete set of files for a managing a new data base model. You simply enter some basic field definitions and press the "Generate" button.
 
-**NOTE** : MuGen is not a two-way tool yet. It generates the code, then forgets
-everything about your data structure. Obviously, it should work from existing or imported field data in order later to regenerate the files with an updated data structure.
+**NOTE** : Be aware that Mugen is not yet a two-way tool.  For now, it generates the code then forgets
+everything about your data structure.  Obviously, it should work from pre-existing, or imported, field data in order later to regenerate the files with an updated data structure.
 
 ###Configuring for Development or Production Environments
 
-Mugen is a development tool that generates run time code, so it is too dangerous for production use.  You can activate or deactivate mugen in the file `lib/applications/meteoris/configs/config.js` by setting "activateMugen" true or false.  You do not need to stop and start Meteor, the change takes place immediately.
+Mugen is a development tool that generates run time code, and so it is too dangerous for production use.  You can activate or deactivate Mugen in the file `lib/applications/meteoris/configs/config.js` by setting  the parameter "activateMugen" true or false.  You do not need to stop and start Meteor, the change takes place immediately.
 
 ![](images/image21.png)
 
