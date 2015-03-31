@@ -91,23 +91,14 @@ To try it out, either go to `http://localhost:3000/mugen`, or use the menu as sh
 
 ![Starting MuGen](http://i.imgur.com/V5LXRFv.png)
 
-        This is the Meteoris UI Generator or called Mugen. It will
-generate a complete(ish) set of files for a new model, just by entering
-the field information and pressing the "Generate" button.
+This is the Meteoris UI Generator or called Mugen. It will generate more or less complete files for a new model. You just enter some basic field definitions press the "Generate" button.
 
-NOTE: mugen is not a two-way tool. It generates the code, then forgets
-everything about your data structure. An improvement, obviously, would
-be to store field data so as to be able to go back and regenerate the
-files with an updated data structure.
+**NOTE** : MuGen is not a two-way tool yet. It generates the code, then forgets
+everything about your data structure. Obviously, it should work from existing or imported field data in order later to regenerate the files with an updated data structure.
 
-Mugen - Configuration for Development and Production Environment
+###Configuring for Development or Production Environments
 
-        Mugen is a code generator tools for development environment. It
-will be very dangerous if it was able to use in production environment,
-because Your User will be able to generate code too. So You can activate
-or deactivate mugen by going to
-"lib/applications/meteoris/configs/config.js" and set "activateMugen"
-variable to false on production.
+Mugen is a development tool that generates run time code, so it is too dangerous for production use.  You can activate or deactivate mugen in the file `lib/applications/meteoris/configs/config.js` by setting "activateMugen" true or false.  You do not need to stop and start Meteor, the change takes place immediately.
 
 ![](images/image21.png)
 
