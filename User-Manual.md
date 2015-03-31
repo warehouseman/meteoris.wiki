@@ -8,11 +8,11 @@ Meteor apps by making use of many of the most recommended packages.
 
 ##Why Use Meteoris
 
--   Generate SCRUD (Search, Create, Read, Update and Delete) code and templates directly from data definitions, saving you from a large amount of hand-coding.
--   Generate Role Base Access Control. User and Role SCRUD is already done for you!
+-   Generate CRUDSS (Create, Retrieve, Update, Delete, Sort and Search) code and templates directly from data definitions, saving yourself large amounts of repetitive hand coding.
+-   Roles Based Access Control definition in your app.  User and Role CRUDSS is already done for you!
 -   Provide MVC/MVVM/MVP boilerplate for meteor v.1.0.x+?
--   Begin your development cycle with shared boilerplate (standardized structure) maintained and kept up-to-date by the Meteoris community
--   Starts you off with many of the best-known Meteor packages used properly by experienced developers.
+-   Begin your development cycle with shared boilerplate _(standardized structure)_ maintained and kept up-to-date by the Meteoris community
+-   Start off with many of the best-known Meteor packages installed and being used properly by experienced developers.
 
 ###Folder Structure
 
@@ -40,53 +40,56 @@ Meteoris uses standard Meteor folder structure, with some minor modifications.
 
 ##Audience
 
-This document addresses the needs of readers who already have some development experience using JavaScript and Meteor. Following through the [official Meteor tutorial](https://www.meteor.com/install) is the minimum requirement.
-Meteor. In this documentation, we'll assume that You are already
-understand the basic of Meteor.
+This document addresses the needs of readers who already have some development experience using JavaScript and Meteor. To have already followed through the [official Meteor tutorial](https://www.meteor.com/install) is the minimum requirement.
 
 ##Installation
 
-​1. Meteoris depends on prior installation of Meteor v.1.0+.  Probably the command you need is as follows, but you should check [the Meteor Reference Manual](http://docs.meteor.com/#/basic/quickstart) to be sure nothing has changed since the time of writing.
+1. Meteoris depends on prior installation of Meteor v.1.0+.  Probably the command you need is as follows, but you should check [the Meteor Reference Manual](http://docs.meteor.com/#/basic/quickstart) to be sure nothing has changed since the time of writing. 
 
- curl https://install.meteor.com | /bin/sh  
+        curl https://install.meteor.com | /bin/sh
 
-​2. Git clone [the Meteoris GitHub repo](https://github.com/radiegtya/meteoris):
+2. Git clone [the Meteoris GitHub repo](https://github.com/radiegtya/meteoris):
 
- git clone https://github.com/radiegtya/meteoris.git yourProjectName  
+        git clone https://github.com/radiegtya/meteoris.git yourProjectName
 
-​3. Prepare for networking.  Edit the file *./lib/applications/meteoris/configs/config.js*. Change these two lines to set the base_url for internal links and the location of your MongoDB server if you do not wish to use the local one.
+3. Prepare for networking.  Edit the file *./lib/applications/meteoris/configs/config.js*. Change these two lines to set the base URL for internal links and the location of your MongoDB server if you do not wish to use the local one.
 
-> baseUrl: "http://yourMeteorServer.yourcompany.tld:3000",
-> mongoUrl: 'mongodb://yourMongoServer:27017/meteoris_app/',
+        baseUrl: 'http://yourMeteorServer.yourCompany.tld:3000',
+        mongoUrl: 'mongodb://yourMongoServer:27017/yourProjectName/',
 
-4. Start up Meteor by typing : 
+    You *can* use localhost:3000 here, but the site will not work well (eg, no images) if accessed from some other host.
 
-> meteor 
+4. Start up Meteor by typing this command ... 
 
-​5. Type this url in Your browser http://localhost:3000 to open the
-demonstration app.
+        meteor
 
-​5. You can login using the basic admin account, and demo account. Use
-email admin@meteoris.me and password admin to logged in as admin, and
-demo@meteoris.me and password demo to logged in as demo. You can also
-register Your own account from registration page.
+5. Type one of the following URLs in your browser to open the demonstration app.
 
-Mugen - the Meteoris UI Generator
+        http://yourMeteorServer.yourCompany.tld:3000
 
-        This documentation originally added by ssteinerX and updated by
-Ega Wachid Radiegtya. The really cool thing about Meteoris is the
-ability to generate basic CRUDSS (Create, Read, Update, Delete, Sorting
-and Searching) code on the fly with nice and simple user interface.
+    or
 
-Now, for what Meteoris does that's cool...
+        http://localhost:3000
 
-Go to:
+6. To login using the admin and demo accounts, use these credentials: 
 
-    http://localhost:3000/mugen
+    UID | PWD
+    --- | ---
+    admin@meteoris.me | admin
+    demo@meteoris.me | demo
 
-or just access this menu
+    You can also register your own account from the registration page.
 
-![](images/image04.png)
+
+## Mugen - the Meteoris UI Generator
+
+Meteoris has an added advantage above the other boilerplate repos you might use.  You can use it to generate basic (Create, Retrieve, Update, Delete, Sort and Search) code from within your application using a simple interface.
+
+Kinda slick, no?
+
+To try it out, either go to `http://localhost:3000/mugen`, or use the menu as shown : 
+
+![Starting MuGen](http://i.imgur.com/V5LXRFv.png)
 
         This is the Meteoris UI Generator or called Mugen. It will
 generate a complete(ish) set of files for a new model, just by entering
