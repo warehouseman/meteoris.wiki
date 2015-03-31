@@ -1,86 +1,69 @@
 ![](http://i.imgur.com/bcJ4uxO.png)
 
-​# Introduction
+#Introduction
 
 Meteoris is a Realtime Javascript Boilerplate and Code
-Generator based on Meteor Js framework v1.0. It helps you structure your
-Meteor Js apps and includes many useful packages.
+Generator based on Meteor JS Framework v1.0. It gives you a running start for your
+Meteor apps by making use of many of the most recommended packages.
 
-Why Use Meteoris
+##Why Use Meteoris
 
--   Generate your apps on the fly using Meteoris UI Generator . No more
-    command prompt to generate basic SCRUD (Search, Create, Read, Update
-    and Delete) code!
--   Generate Role Base Access Control without any coding!
--   Looking for MVC/MVVM/MVP boilerplate for meteor v.1.0.x+?
--   Tired of installing required packages/plugin and searching for the
-    best packages?
--   Want a standard way to structure all of your Meteor projects so
-    they're consistent every time?
--   Confused or don't have the time to learn about what’s new in the
-    latest meteor version?
+-   Generate SCRUD (Search, Create, Read, Update and Delete) code and templates directly from data definitions, saving you from a large amount of hand-coding.
+-   Generate Role Base Access Control. User and Role SCRUD is already done for you!
+-   Provide MVC/MVVM/MVP boilerplate for meteor v.1.0.x+?
+-   Begin your development cycle with shared boilerplate (standardized structure) maintained and kept up-to-date by the Meteoris community
+-   Starts you off with many of the best-known Meteor packages used properly by experienced developers.
 
-Folder Structure
+###Folder Structure
 
-Meteoris using standard meteor folder structure, with just little
-modification.
+Meteoris uses standard Meteor folder structure, with some minor modifications.
 
-client/                 \# Client folder
+    ├── client                \# All client-side dynamic artifacts
+    │   ├── assets             \# Client-side widgets
+    │   ├── css                \# Static stylesheets
+    │   ├── routers            \# Business route definitions
+    │   ├── sass               \# Styling generator
+    │   ├── templates          \# Application structure templates and helper code
+    │   └── views              \# Business templates and helper code
+    ├── lib                   \# Client & server joint action artifacts
+    │   ├── applications       \# Routing and housekeeping
+    │   ├── collections        \# Data strucutre definitions
+    │   ├── controllers        \# Control data movement between collections and views
+    ├── public                \# Your static content for public consumption
+    │   ├── font               \# fonts
+    │   ├── images             \# images
+    │   └── svg                \# vector graphics
+    └── server                \# Server-side folder for secure services
 
-    assets/             \# Packages with global variable
 
-    configs/            \# Configuration files on the client
+#Documentation
 
-    css/                \# Css files
+##Audience
 
-    templates/          \# Custom your template here
-
-    views/              \# Your views files
-
-        backend/        \# Backend view pages
-
-        frontend/       \# Frontend view pages
-
-lib/                    \# Executed both from client/server
-
-    applications/       \# framework base classes
-
-    collections/        \# Your collection files
-
-    controllers/        \# Your controllers files
-
-        backend/        \# Backend Controllers logical
-
-        frontend/       \# Frontend Controllers logical
-
-    router.js           \# Your routing location
-
-public/                 \# Your images or file
-
-server/                 \# Server folder
-
-​2. Meteoris Documentation
-
-        Before using Meteoris, make sure You have basic knowledge about
+This document addresses the needs of readers who already have some development experience using JavaScript and Meteor. Following through the [official Meteor tutorial](https://www.meteor.com/install) is the minimum requirement.
 Meteor. In this documentation, we'll assume that You are already
 understand the basic of Meteor.
 
-Installation
+##Installation
 
-​1. Before using Meteoris, make sure You have installed Meteor v.1.0+.
-To install Meteor, simply run this command:
+​1. Meteoris depends on prior installation of Meteor v.1.0+.  Probably the command you need is as follows, but you should check [the Meteor Reference Manual](http://docs.meteor.com/#/basic/quickstart) to be sure nothing has changed since the time of writing.
 
  curl https://install.meteor.com | /bin/sh  
 
-​2. Git clone this repo:
+​2. Git clone [the Meteoris GitHub repo](https://github.com/radiegtya/meteoris):
 
  git clone https://github.com/radiegtya/meteoris.git yourProjectName  
 
-​3. Change directory to your app, then just run: NOTE: why sudo?
+​3. Prepare for networking.  Edit the file *./lib/applications/meteoris/configs/config.js*. Change these two lines to set the base_url for internal links and the location of your MongoDB server if you do not wish to use the local one.
 
- sudo meteor 
+> baseUrl: "http://yourMeteorServer.yourcompany.tld:3000",
+> mongoUrl: 'mongodb://yourMongoServer:27017/meteoris_app/',
 
-​4. Type this url in Your browser http://localhost:3000 to open the
+4. Start up Meteor by typing : 
+
+> meteor 
+
+​5. Type this url in Your browser http://localhost:3000 to open the
 demonstration app.
 
 ​5. You can login using the basic admin account, and demo account. Use
