@@ -169,20 +169,19 @@ To do it, simply open up the `mugen` page again and fill the various fields as s
 
 For this collection we will have `name`, `jobId`, and `birthDate` fields.  The `name` field is treated the same as before, but the `jobId` field is special.  We fill the `Belongs to Collection` field with "Jobs".  This indicates that `jobId` is to be a foreign key on the `Jobs` collection.
 
-It is no coincidence that this looks just like the DDL of RDBMS systems; under the hood, Meteoris uses the Meteor package aldeed:simple-schema to enforce relational integrity.  Un-addressed at this point is question of obtaining the correct key.  We will return to it shortly.
+It is no coincidence that this looks just like the DDL of RDBMS systems; under the hood, Meteoris uses the Meteor package `aldeed:simple-schema` to enforce relational integrity.  Un-addressed at this point is thequestion of obtaining the correct key.  We will return to it shortly.
 
-Also interesting here, is the birthDate field.  When Mugen encounters a "Date" type, it all the code for a working "datepicker" widget.
+Also interesting here, is the `birthDate` field.  When Mugen encounters a "Date" type, it generates all the code for a working "datepicker" widget.
 
 Congratulations. We have now generated our Employees module.
 
 ![Employees](http://i.imgur.com/xlwr62H.png)
 
-        Click the insert button, and You will redirected to the insert
-page.
+Click the insert button to open the insert page.
 
-![](images/image42.png)
+![Insert employees](http://i.imgur.com/IacN51L.png)
 
-        Uh oh, look at the form above. You can clearly see that job is
+Now we face the problem of obtaining the ID key for the employee's job. You can clearly see that job is
 related to the Jobs collection right? So We must input the jobId instead
 of input it with the job title. So the question is how We fill it? In
 this section We'll just fill it by hardcoded it although this is
@@ -190,7 +189,7 @@ very-very bad idea. To do that, open up your mongoDB tools (here I am
 using robomongo), and search the job that You want to be inserted. Copy
 it and paste it in your job form.
 
-![](images/image43.png)
+![job record](http://i.imgur.com/U62YoyG.png)
 
 ![](images/image44.png)
 
