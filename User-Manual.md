@@ -210,18 +210,18 @@ Examining this `employeesIndex` template, we see that the "Job" column refers to
 
 Having made that change, the employee index should now look like the next image, with the correctly displayed job title -- not just an id.
 
-![](http://i.imgur.com/dYFHv3U.png)
+![corrected table](http://i.imgur.com/dYFHv3U.png)
 
-It should be evident that all the hard, error-prone, donkey work of developing a CRUD page, is handled generically by Mugen.  Compare that to hand-coding jQuery widgets to create similar pages over and over again.
+It should be evident that all the hard, error-prone, donkey work of developing a CRUD page, is handled generically by Mugen.  Compare that to the tedium of hand-coding jQuery widgets to create similar pages -- over and over again!
 
-![](http://i.imgur.com/S2X4SlP.png)
+![attribute definition](http://i.imgur.com/S2X4SlP.png)
 
         Don't forget We still have a duty to make Our User don't
 manually insert the id when inserting Employees. So, open up your code
 again at clients/views/employees/\_form.html. (\_form.html here are used
 by insert and update action). The default code will look like this.
 
-![](http://i.imgur.com/HDgdZ7V.png)
+![employee data form code](http://i.imgur.com/HDgdZ7V.png)
 
         To make it aligned correctly, just use Your favorite IDE. In
 this documentation I am using Netbeans IDE and just press alt+shift+f,
@@ -229,7 +229,7 @@ then the code will be aligned correctly automatically. Then let's get
 our hand dirty again, change the highlighted code below which is still
 an input text to dropdown list.
 
-![](images/image16.png)
+![](http://i.imgur.com/L3kGpYo.png)
 
         change the code to dropdown list like the code below.
 
