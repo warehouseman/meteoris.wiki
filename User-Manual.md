@@ -181,13 +181,11 @@ Click the insert button to open the insert page.
 
 ![Insert employees](http://i.imgur.com/IacN51L.png)
 
-Now we face the problem of obtaining the ID key for the employee's job. You can clearly see that job is
-related to the Jobs collection right? So We must input the jobId instead
-of input it with the job title. So the question is how We fill it? In
-this section We'll just fill it by hardcoded it although this is
-very-very bad idea. To do that, open up your mongoDB tools (here I am
-using robomongo), and search the job that You want to be inserted. Copy
-it and paste it in your job form.
+Now we face the problem of obtaining the ID key for the employee's job.   We may **not** use the job title "Programmer" at this point because, for one thing, we may want to alter it in the future and, for another, we already indicated that employees would be related to their job by `jobId`, not `title`.
+
+So the question is, "How do we fill it"?  For the time being, we will take the brute force approach and stuff the key directly in there, since our first priority is to prove the relations work.
+
+To get the key, we open up our MongoDB tools (here we're using Robomongo), search the job we want to use, copy it and paste it into the job form.
 
 ![job record](http://i.imgur.com/U62YoyG.png)
 
