@@ -146,14 +146,13 @@ The next step is simply to press the Generate button. Give it a few moments to c
 
 Awesome! Your code just successfully generated. Easy right?
 
-![](images/image14.png)
+![Jobs CRUDSS](http://i.imgur.com/rfjBxqq.png)
 
-        You can do CRUDSS action for Jobs there. Here is the example for
-insert/create action (of course with built in validation).
+        You can do CRUDSS action for Jobs there. Here is the example for insert/create action (of course with built in validation).
 
-![](images/image35.png)
+![](http://i.imgur.com/Imnoffi.png)
 
-![](images/image36.png)
+![](http://i.imgur.com/lxgsakh.png)
 
         Then Your data successfully inserted and redirect You to the
 view page.
