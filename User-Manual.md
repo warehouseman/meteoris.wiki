@@ -167,19 +167,15 @@ To do it, simply open up the `mugen` page again and fill the various fields as s
 
 ![Employees](http://i.imgur.com/PqaZSc5.png)
 
-For this collection we will have name, jobId, and birthDate fields.  The name field is treated the same as before, but the jobId field is special.  We fill the `Belongs to Collection` field with "Jobs".  This indicates that jobId is to be a foreign key on the Jobs collection.
+For this collection we will have `name`, `jobId`, and `birthDate` fields.  The `name` field is treated the same as before, but the `jobId` field is special.  We fill the `Belongs to Collection` field with "Jobs".  This indicates that `jobId` is to be a foreign key on the `Jobs` collection.
 
-It just looks like relational db with SQL right? Ok then what
-about relational key. It is the key helpers to display relational join
-field easily when on code (in the next section, I'll give detail
-explanation about this). Now, try to look at the birthDate field type,
-We fill it with "Date" type, so when Mugen generated the code, the form
-will be automatically being datepicker type. Cool eh? If you have
-understand what We fill here, just generate the code.
+It is no coincidence that this looks just like the DDL of RDBMS systems; under the hood, Meteoris uses the Meteor package aldeed:simple-schema to enforce relational integrity.  Un-addressed at this point is question of obtaining the correct key.  We will return to it shortly.
 
-Congratulation You are now having generated Employees app.
+Also interesting here, is the birthDate field.  When Mugen encounters a "Date" type, it all the code for a working "datepicker" widget.
 
-![](images/image41.png)
+Congratulations. We have now generated our Employees module.
+
+![Employees](http://i.imgur.com/xlwr62H.png)
 
         Click the insert button, and You will redirected to the insert
 page.
