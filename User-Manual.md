@@ -127,6 +127,8 @@ In the pages that follow we will develop a simple real world case of two collect
 
 ![ER - Jobs and Employees](http://i.imgur.com/vI85VwG.png)
 
+###Jobs
+
 By convention, we will use lower case lettering for the table/collection name (jobs/employees), but title case lettering for the collection/model code (Jobs/Employees). We will generate the Jobs collection first.  The schema will look like this : 
 
 ![Mugen](http://i.imgur.com/ZUvnane.png)
@@ -156,13 +158,14 @@ Once the job definition is saved successfully you are redirected to the view pag
 
 ![Get object ID](http://i.imgur.com/H2ltkgd.png)
 
-        You can also try update, remove, search, and sorting (although
-insert, update, and remove action only available for admin user). But
-I'll not explains it here. The next step is generating the "Employees"
-code. To do that simply open up the mugen again and fill the field like
-this.
+When multiple records have been inserted you, as `admin` user can experiment with updating, removing, searching, and sorting.
 
-![](http://i.imgur.com/PqaZSc5.png)
+###Employees
+The next step is to generate the CRUDSS code for "Employees".
+
+To do it, simply open up the `mugen` page again and fill the field like this : 
+
+![Employees](http://i.imgur.com/PqaZSc5.png)
 
         On the above picture, I fill the name, jobId, and birthDate
 field. The name field just like regular input. The jobId field is little
