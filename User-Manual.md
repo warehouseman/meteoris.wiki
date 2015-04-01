@@ -116,18 +116,14 @@ Once you have _admin_ privileges the `User` menu opens the user list editor, whi
 
 ##CRUDSS Generator
 
-        The Meteoris coolest feature is the CRUDSS generator UI called
-Mugen. You can accessing it from "localhost:3000/mugen". You can also
-access it from mugen/crudss generator menu.
+The preeminent feature of Meteoris is **Mugen** the CRUDSS generator UI.  When enabled, you can reach it through the menu bar, or by opening the URL, http://yourMeteorServer.yourCompany.tld:3000/mugen.
 
-![](images/image04.png)
+![Mugen](http://i.imgur.com/8I3O1nl.png)
 
-        To make You easily understand how to use it, I'll give example
-in real world usage. I'll make two collections which are "Jobs" and
-"Employees". The table structure will be like this, which mean Jobs has
-many Employees.
+In the pages that follow we will develop a simple real world case of two collections: "Jobs" and
+"Employees". The table structure will be like this, where a single Job may have one or many Employees.
 
-![](images/image10.png)
+![ER - Jobs and Employees](http://i.imgur.com/vI85VwG.png)
 
         I am using lower case (jobs/employees) for the table/collection
 name, but in the collection/model code it will be title case
