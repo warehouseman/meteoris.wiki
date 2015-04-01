@@ -106,11 +106,9 @@ Attempts to return to Mugen after it has been disabled will take users to your d
 
 ###Default Generated User
 
-        Meteoris already have two generated basic user for You. it was
-admin and demo (it has been mentioned on installation section part 5).
-To see the users list, You can login using admin from the login page.
+As mentioned above in `Installation`, Meteoris provides two predefined users: admin and demo. The list of all users is only accessible to you when you have logged in with admin privileges.
 
-![](images/image23.png)
+![Login sheet](http://i.imgur.com/uzyvrxP.png)
 
         Then go to the user menu to see the list of the user. Of course
 You can also insert, update and remove user here when logged in as admin
