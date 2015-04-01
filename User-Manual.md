@@ -148,16 +148,13 @@ Awesome! Your code just successfully generated. Easy right?
 
 ![Jobs CRUDSS](http://i.imgur.com/rfjBxqq.png)
 
-        You can do CRUDSS action for Jobs there. Here is the example for insert/create action (of course with built in validation).
-
-![](http://i.imgur.com/Imnoffi.png)
+Here you can see insert/create in action, with built-in validation.
 
 ![](http://i.imgur.com/lxgsakh.png)
 
-        Then Your data successfully inserted and redirect You to the
-view page.
+When the job definition is saved successfully you are redirected to the view page.
 
-![](images/image37.png)
+![Get object ID](http://i.imgur.com/H2ltkgd.png)
 
         You can also try update, remove, search, and sorting (although
 insert, update, and remove action only available for admin user). But
