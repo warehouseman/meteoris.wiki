@@ -219,14 +219,14 @@ field at the Jobs collection. So we can easily type
 "relationKey.relationField" which is "job.title" because Jobs collection
 has title field.
 
-![](images/image18.png)
+![](http://i.imgur.com/S2X4SlP.png)
 
         Don't forget We still have a duty to make Our User don't
 manually insert the id when inserting Employees. So, open up your code
 again at clients/views/employees/\_form.html. (\_form.html here are used
 by insert and update action). The default code will look like this.
 
-![](images/image15.png)
+![](http://i.imgur.com/HDgdZ7V.png)
 
         To make it aligned correctly, just use Your favorite IDE. In
 this documentation I am using Netbeans IDE and just press alt+shift+f,
