@@ -212,12 +212,7 @@ Having made that change, the employee index should now look like the next image,
 
 ![](http://i.imgur.com/dYFHv3U.png)
 
-        Easy right? Don't be confuse, it's not a magic, it just well
-written code. Remember that We have set the relation key before We
-generated the code right? It was the key which We can use to get the
-field at the Jobs collection. So we can easily type
-"relationKey.relationField" which is "job.title" because Jobs collection
-has title field.
+It should be evident that all the hard, error-prone, donkey work of developing a CRUD page, is handled generically by Mugen.  Compare that to hand-coding jQuery widgets to create similar pages over and over again.
 
 ![](http://i.imgur.com/S2X4SlP.png)
 
