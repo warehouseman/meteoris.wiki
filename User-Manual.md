@@ -198,13 +198,13 @@ We have an employee inserted successfully, albeit with the job title still repre
 Now we can get our hands dirty with a bit of coding. 
 
 The page http://server:3000/employees/index provides clients (users) with a view into the Employees collection, so the corresponding source file can be found at the similarly named location client/views/employees/index.html.  This will be familiar to application developers who have used Ruby on
-Rails, Python Django or PHP frameworks like Yii or Laravel
+Rails, Python Django or PHP frameworks like Yii or Laravel.
+
+Notice, of course, that this is not a complete HTML page.  Rather it is a Meteor template named `employeesIndex`.
 
 ![](http://i.imgur.com/1DtlYus.png)
 
-        Look at the code above, the job field are still using "jobId" to
-show up the value on the screen. So our job is just change it to
-"job.title".
+Examining this `employeesIndex` template, we see that the "Job" column refers to the `jobId` attribute of the `Employee` collection.  Our next task is to change it to display "job.title" instead; the `title` attribute of the `Job` collection.
 
 ![](images/image20.png)
 
