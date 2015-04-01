@@ -140,7 +140,11 @@ The points to notice are :
  - Belongs to Collection -- blank
  - Relation Key -- blank
 
-Look at the table below, there You can see that it will generated the code to some directory in clients/routers/jobs.js etc. Of course You can also choose which one will be generated. Is it the router, views, collections, controllers or server. In this documentation I'll just generate it all with clicking generate button. To access the generated code, go to "http://localhost:3000/jobs", Awesome! Your code just successfully generated. Easy right?
+The table in the bottom half of the page provides the target storage location of the five files which will be generated.  You can limit generation to a subset of those five.
+
+The next step is simply to press the Generate button. Give it a few moments to complete, then view the _jobs_ CRUDSS page at http://yourMeteorServer.yourCompany.tld:3000/jobs. 
+
+Awesome! Your code just successfully generated. Easy right?
 
 ![](images/image14.png)
 
