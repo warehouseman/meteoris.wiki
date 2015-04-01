@@ -131,18 +131,16 @@ By convention, we will use lower case lettering for the table/collection name (j
 
 ![Mugen](http://i.imgur.com/ZUvnane.png)
 
-        You can see that I fill the collection field with jobs, first
-field name with title, first field type with String, I check the
-required field, so user must fill the title, blank first label field,
-blank belongs to collection field, and blank relation key field.
+The points to notice are : 
+ - Collection Name -- **jobs**
+ - Name -- **title**
+ - Type -- **String**
+ - Required -- **checked** (indicating that a **title** is obligatory)
+ - Label -- blank
+ - Belongs to Collection -- blank
+ - Relation Key -- blank
 
-Look at the table below, there You can see that it will generated the
-code to some directory in clients/routers/jobs.js etc. Of course You can
-also choose which one will be generated. Is it the router, views,
-collections, controllers or server. In this documentation I'll just
-generate it all with clicking generate button. To access the generated
-code, go to "http://localhost:3000/jobs", Awesome! Your code just
-successfully generated. Easy right?
+Look at the table below, there You can see that it will generated the code to some directory in clients/routers/jobs.js etc. Of course You can also choose which one will be generated. Is it the router, views, collections, controllers or server. In this documentation I'll just generate it all with clicking generate button. To access the generated code, go to "http://localhost:3000/jobs", Awesome! Your code just successfully generated. Easy right?
 
 ![](images/image14.png)
 
