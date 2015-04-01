@@ -158,12 +158,12 @@ Once the job definition is saved successfully you are redirected to the view pag
 
 ![Get object ID](http://i.imgur.com/H2ltkgd.png)
 
-When multiple records have been inserted you, as `admin` user can experiment with updating, removing, searching, and sorting.
+When multiple records have been inserted you, as `admin` user, can experiment with updating, removing, searching, and sorting.
 
 ###Employees
 The next step is to generate the CRUDSS code for "Employees".
 
-To do it, simply open up the `mugen` page again and fill the field like this : 
+To do it, simply open up the `mugen` page again and fill the various fields as shown : 
 
 ![Employees](http://i.imgur.com/PqaZSc5.png)
 
