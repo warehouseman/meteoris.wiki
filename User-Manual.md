@@ -229,17 +229,17 @@ then the code will be aligned correctly automatically. Then let's get
 our hand dirty again, change the highlighted code below which is still
 an input text to dropdown list.
 
-![](http://i.imgur.com/L3kGpYo.png)
+![the line to edit](http://i.imgur.com/L3kGpYo.png)
 
         change the code to dropdown list like the code below.
 
-![](images/image27.png)
+![drop-down code](http://i.imgur.com/91FlEGn.png)
 
         on the above code We can clearly see that we loop through "jobs"
 (\#each jobs). So we need a helper to get the jobs collection. Open up
 "client/view/employees/\_form.js" and add this code.
 
-![](images/image28.png)
+![job finder code](http://i.imgur.com/01tJLSl.png)
 
                 We already get all jobs, so don't forget to change the
 controller with subscribing the jobs collection. In this doc We'll just
