@@ -152,7 +152,7 @@ Here you can see insert/create in action, with built-in validation.
 
 ![](http://i.imgur.com/lxgsakh.png)
 
-When the job definition is saved successfully you are redirected to the view page.
+Once the job definition is saved successfully you are redirected to the view page.
 
 ![Get object ID](http://i.imgur.com/H2ltkgd.png)
 
@@ -162,7 +162,7 @@ I'll not explains it here. The next step is generating the "Employees"
 code. To do that simply open up the mugen again and fill the field like
 this.
 
-![](images/image38.png)
+![](http://i.imgur.com/PqaZSc5.png)
 
         On the above picture, I fill the name, jobId, and birthDate
 field. The name field just like regular input. The jobId field is little
