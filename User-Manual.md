@@ -197,14 +197,10 @@ We have an employee inserted successfully, albeit with the job title still repre
 
 Now we can get our hands dirty with a bit of coding. 
 
-        Because We are on http://localhost:3000/employees/index it means
-that We should update the code at
-client/views/employees/index.html looks like at home right? That's is
-also the cool thing about meteoris, the code structure just like Ruby on
-Rails, Phyton, Yii Php Framework, or Laravel Php Framework. So You will
-feel like home.
+The page http://server:3000/employees/index provides clients (users) with a view into the Employees collection, so the corresponding source file can be found at the similarly named location client/views/employees/index.html.  This will be familiar to application developers who have used Ruby on
+Rails, Python Django or PHP frameworks like Yii or Laravel
 
-![](images/image40.png)
+![](http://i.imgur.com/1DtlYus.png)
 
         Look at the code above, the job field are still using "jobId" to
 show up the value on the screen. So our job is just change it to
