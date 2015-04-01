@@ -202,16 +202,15 @@ Rails, Python Django or PHP frameworks like Yii or Laravel.
 
 Notice, of course, that this is not a complete HTML page.  Rather it is a Meteor template named `employeesIndex`.
 
-![](http://i.imgur.com/1DtlYus.png)
+![employee view index before](http://i.imgur.com/1DtlYus.png)
 
 Examining this `employeesIndex` template, we see that the "Job" column refers to the `jobId` attribute of the `Employee` collection.  Our next task is to change it to display "job.title" instead; the `title` attribute of the `Job` collection.
 
-![](images/image20.png)
+![employee view index after](http://i.imgur.com/SVdkePG.png)
 
-        Now Your app should look like this. The job title will be
-displayed correctly instead just an id.
+Having made that change the employee index should now look like the next image, with the correctly displayed instead just an id.
 
-![](images/image17.png)
+![](http://i.imgur.com/dYFHv3U.png)
 
         Easy right? Don't be confuse, it's not a magic, it just well
 written code. Remember that We have set the relation key before We
