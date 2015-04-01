@@ -106,17 +106,15 @@ Attempts to return to Mugen after it has been disabled will take users to your d
 
 ###Default Generated User
 
-As mentioned above in `Installation`, Meteoris provides two predefined users: admin and demo. The list of all users is only accessible to you when you have logged in with admin privileges.
+As mentioned above in `Installation`, Meteoris provides two predefined users: admin and demo. The list of all users is only accessible to you when you have logged in with _admin_ privileges.
 
-![Login sheet](http://i.imgur.com/uzyvrxP.png)
+![Login sheet](http://i.imgur.com/StWmRrz.png)
 
-        Then go to the user menu to see the list of the user. Of course
-You can also insert, update and remove user here when logged in as admin
-(because demo or basic user doesn't have privilage to access user menu).
+Once you have _admin_ privileges the `User` menu opens the user list editor, which permits to insert, update and remove users. (In a production system, of course, the menu item ought to be hidden from unauthorized users.) 
 
-![](images/image06.png)
+![User Editor](http://i.imgur.com/v4If3sF.png)
 
-Mugen - Crudss Generator
+##CRUDSS Generator
 
         The Meteoris coolest feature is the CRUDSS generator UI called
 Mugen. You can accessing it from "localhost:3000/mugen". You can also
