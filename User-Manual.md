@@ -116,21 +116,20 @@ Once you have _admin_ privileges the `User` menu opens the user list editor, whi
 
 ##CRUDSS Generator
 
-The preeminent feature of Meteoris is **Mugen** the CRUDSS generator UI.  When enabled, you can reach it through the menu bar, or by opening the URL, http://yourMeteorServer.yourCompany.tld:3000/mugen.
+The preeminent feature of Meteoris is **Mugen** the CRUDSS generator UI.
+
+When enabled, you can reach it through the menu bar, or by opening the URL, http://yourMeteorServer.yourCompany.tld:3000/mugen.
 
 ![Mugen](http://i.imgur.com/8I3O1nl.png)
 
 In the pages that follow we will develop a simple real world case of two collections: "Jobs" and
-"Employees". The table structure will be like this, where a single Job may have one or many Employees.
+"Employees". The table structure will be "one-to-many", where a single Job may have one or more Employees.
 
 ![ER - Jobs and Employees](http://i.imgur.com/vI85VwG.png)
 
-        I am using lower case (jobs/employees) for the table/collection
-name, but in the collection/model code it will be title case
-(Jobs/Employees). For now I'll generate the Jobs collection first, the
-schema will be like this.
+By convention, we will use lower case lettering for the table/collection name (jobs/employees), but title case lettering for the collection/model code (Jobs/Employees). We will generate the Jobs collection first.  The schema will look like this : 
 
-![](images/image08.png)
+![Mugen](http://i.imgur.com/ZUvnane.png)
 
         You can see that I fill the collection field with jobs, first
 field name with title, first field type with String, I check the
