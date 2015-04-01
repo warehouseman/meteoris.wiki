@@ -189,12 +189,11 @@ To get the key, we open up our MongoDB tools (here we're using Robomongo), searc
 
 ![job record](http://i.imgur.com/U62YoyG.png)
 
-![](images/image44.png)
+![pasting ID](http://i.imgur.com/ScCxNkO.png)
 
-        Now We have successfully insert the employee. But job still an
-id, and not the job title itself. It's ok for now.
+We have an employee inserted successfully, albeit with the job title still represented by `jobId`, not the job title itself.  We'll return to it yet again.
 
-![](images/image39.png)
+![](http://i.imgur.com/gv2bZI5.png)
 
         Don't be sad, We can easily fix it Man! Open up Your code and
 let's get our hand a little dirty. note: if You can't write/update Your
