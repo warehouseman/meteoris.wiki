@@ -142,7 +142,7 @@ The points to notice are :
  - Belongs to Collection -- blank
  - Relation Key -- blank
 
-The table in the bottom half of the page provides the target storage location of the five files which will be generated.  You can limit generation to a subset of those five.
+The table in the bottom half of the page provides the target storage location of the five categories of  files which will be generated.  You can limit generation to a subset of those five.
 
 The next step is simply to press the Generate button. Give it a few moments to complete, then view the _jobs_ CRUDSS page at http://yourMeteorServer.yourCompany.tld:3000/jobs. 
 
@@ -169,7 +169,7 @@ To do it, simply open up the `mugen` page again and fill the various fields as s
 
 For this collection we will have `name`, `jobId`, and `birthDate` fields.  The `name` field is treated the same as before, but the `jobId` field is special.  We fill the `Belongs to Collection` field with "Jobs".  This indicates that `jobId` is to be a foreign key on the `Jobs` collection.
 
-It is no coincidence that this looks just like the DDL of RDBMS systems; under the hood, Meteoris uses the Meteor package `aldeed:simple-schema` to enforce relational integrity.  Un-addressed at this point is thequestion of obtaining the correct key.  We will return to it shortly.
+It is no coincidence that this looks just like the DDL of RDBMS systems; under the hood, Meteoris uses the Meteor package `aldeed:simple-schema` to enforce relational integrity.  Un-addressed at this point is the question of obtaining the correct key.  We will return to it shortly.
 
 Also interesting here, is the `birthDate` field.  When Mugen encounters a "Date" type, it generates all the code for a working "datepicker" widget.
 
@@ -185,19 +185,17 @@ Now we face the problem of obtaining the ID key for the employee's job.   We may
 
 So the question is, "How do we fill it"?  For the time being, we will take the brute force approach and stuff the key directly in there, since our first priority is to prove the relations work.
 
-To get the key, we open up our MongoDB tools (here we're using Robomongo), search the job we want to use, copy it and paste it into the job form.
+To get the key, we open up our MongoDB tools (here we're using Robomongo), search the job we want to use, copy it and paste it into the job form.  (Deep dark secret :: you can also get the ID from the URL when viewing or editing the Job record, eg,  http://yourMeteorServer.yourCompany.tld:3000/jobs/update/J4buiMvD9bPrAKkSe)
 
 ![job record](http://i.imgur.com/U62YoyG.png)
 
 ![pasting ID](http://i.imgur.com/ScCxNkO.png)
 
-We have an employee inserted successfully, albeit with the job title still represented by `jobId`, not the job title itself.  We'll return to it yet again.
+We have an employee inserted successfully, albeit with the job title still represented by `jobId`, not the job title itself.  Hence the next task ...
 
 ![](http://i.imgur.com/gv2bZI5.png)
 
-        Don't be sad, We can easily fix it Man! Open up Your code and
-let's get our hand a little dirty. note: if You can't write/update Your
-code dont forget to sudo chmod -R 777 it.
+Now we can get our hands dirty with a bit of coding. 
 
         Because We are on http://localhost:3000/employees/index it means
 that We should update the code at
