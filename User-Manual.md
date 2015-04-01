@@ -167,11 +167,9 @@ To do it, simply open up the `mugen` page again and fill the various fields as s
 
 ![Employees](http://i.imgur.com/PqaZSc5.png)
 
-        On the above picture, I fill the name, jobId, and birthDate
-field. The name field just like regular input. The jobId field is little
-different here, You can see that I fill the Belongs to collection field
-with "Jobs", it means that jobId are foreign key from table/collection
-Jobs. It just looks like relational db with SQL right? Ok then what
+For this collection we will have name, jobId, and birthDate fields.  The name field is treated the same as before, but the jobId field is special.  We fill the `Belongs to Collection` field with "Jobs".  This indicates that jobId is to be a foreign key on the Jobs collection.
+
+It just looks like relational db with SQL right? Ok then what
 about relational key. It is the key helpers to display relational join
 field easily when on code (in the next section, I'll give detail
 explanation about this). Now, try to look at the birthDate field type,
