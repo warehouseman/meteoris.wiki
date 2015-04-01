@@ -248,11 +248,11 @@ auto completer and subscribe the data only what You need. But it's ok
 for now. Open up "lib/controllers/EmployeesController.js" and add this
 code.
 
-![](images/image25.png)
+![employee subscribes to jobs](http://i.imgur.com/gX6T7cX.png)
 
 Ok, now when We look at the form again it will look like this.
 
-![](images/image26.png)
+![dropdown working](http://i.imgur.com/IYk6RtC.png)
 
         Cool, now the User able to choose the job easily from dropdown.
 In the next version of meteoris I think I'll update this automatically
