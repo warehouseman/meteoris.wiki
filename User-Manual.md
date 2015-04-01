@@ -208,7 +208,7 @@ Examining this `employeesIndex` template, we see that the "Job" column refers to
 
 ![employee view index after](http://i.imgur.com/SVdkePG.png)
 
-Having made that change the employee index should now look like the next image, with the correctly displayed instead just an id.
+Having made that change, the employee index should now look like the next image, with the correctly displayed job title -- not just an id.
 
 ![](http://i.imgur.com/dYFHv3U.png)
 
