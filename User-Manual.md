@@ -207,13 +207,12 @@ The change is simple enough: replace {{name}} with {{title}} and delete the "tra
           {{/each}}
         </select>
 
-![pasting ID](http://i.imgur.com/ScCxNkO.png)
 
-We have an employee inserted successfully, albeit with the job title still represented by `jobId`, not the job title itself.  Hence the next task ...
+We have an employee inserted successfully, albeit with the job title still blank, as the next image shows.  Hence the next task ...
 
-![](http://i.imgur.com/gv2bZI5.png)
+![](http://i.imgur.com/QErk4Qb.png)
 
-Now we can get our hands dirty with a bit of coding. 
+Now we can get our hands dirty again with a tiny bit more coding. 
 
 The page http://server:3000/employees/index provides clients (users) with a view into the Employees collection, so the corresponding source file can be found at the similarly named location client/views/employees/index.html.  This will be familiar to application developers who have used Ruby on
 Rails, Python Django or PHP frameworks like Yii or Laravel.
