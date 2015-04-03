@@ -181,9 +181,13 @@ Congratulations. We have now generated our Employees module.
 
 Click the insert button to open the insert page.
 
-![Insert employees](http://i.imgur.com/IacN51L.png)
+![Insert employees  IacN51L.png](http://i.imgur.com/SkoOklD.png)
 
-Now we face the problem of obtaining the ID key for the employee's job.   We may **not** use the job title "Programmer" at this point because, for one thing, we may want to alter it in the future and, for another, we already indicated that employees would be related to their job by `jobId`, not `title`.
+Now we need to get the correct value for the dropdown list.  We don't have the job title here because we already indicated that employees would be related to their job by `jobId`, not `title` and we haven't told Meteoris to use title. Nevertheless Meteoris has gone as far as it can.
+
+In this next image you can see that Meteoris has already obtained the record key for each Job; it just doesn't know which attribute to use.
+
+![Employees](http://i.imgur.com/cdWM0Zi.png)
 
 So the question is, "How do we fill it"?  For the time being, we will take the brute force approach and stuff the key directly in there, since our first priority is to prove the relations work.
 
