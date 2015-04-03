@@ -189,7 +189,26 @@ In this next image you can see that Meteoris has already obtained the record key
 
 ![Employees](http://i.imgur.com/cdWM0Zi.png)
 
-So the question is, "How do we fill it"?  For the time being, we will take the brute force approach and stuff the key directly in there, since our first priority is to prove the relations work.
+The dropdown shows which record keys it has found and specifies which exact file to edit in order to obtain the correct text directly.  In the file, `client/views/employees/_form.html`, we find lines of code like these : 
+
+        <select id="jobId" class="form-control">
+          <option value=""></option>
+          {{#each jobs}}
+            <option value="{{_id}}" {{selected ../jobId}}>{{name}} Using jobs.name here for record "{{_id}}". Correct it in the file : client/views/employees/_form.html</option>
+          {{/each}}
+        </select>
+
+The change is simple enough, replace {{name}} with {{title}} and delete the "training wheel" text : 
+
+        <select id="jobId" class="form-control">
+          <option value=""></option>
+          {{#each jobs}}
+            <option value="{{_id}}" {{selected ../jobId}}>{{title}}</option>
+          {{/each}}
+        </select>
+
+
+ keysthat it is finding the recordSo the question is, "How do we fill it"?  For the time being, we will take the brute force approach and stuff the key directly in there, since our first priority is to prove the relations work.
 
 To get the key, we open up our MongoDB tools (here we're using Robomongo), search the job we want to use, copy it and paste it into the job form.  (Deep dark secret :: you can also get the ID from the URL when viewing or editing the Job record, eg,  http://yourMeteorServer.yourCompany.tld:3000/jobs/update/J4buiMvD9bPrAKkSe)
 
