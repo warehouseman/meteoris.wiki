@@ -81,9 +81,9 @@ This document addresses the needs of readers who already have some development e
 
 ## Mugen - the Meteoris UI Generator
 
-Meteoris has an added advantage above other boilerplate repos you might be invited to use.  It will generate basic (Create, Retrieve, Update, Delete, Sort and Search) code from within your developed application using a simple interface.
+Meteoris has an added advantage above other boilerplate repos you might be invited to use.  It will generate basic Create, Retrieve, Update, Delete, Sort and Search code (CRUDSS) from within your developed application using a simple interface.
 
-Kinda slick, no?
+The files are immediately available for full use, and Mugen can be disabled for demos and removed for production, easily.
 
 To try it out, either go to `http://localhost:3000/mugen`, or use the menu as shown : 
 
