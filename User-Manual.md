@@ -183,13 +183,13 @@ Click the insert button to open the insert page.
 
 ![Insert employees  IacN51L.png](http://i.imgur.com/SkoOklD.png)
 
-Now we need to get the correct value for the dropdown list.  We don't have the job title here because we already indicated that employees would be related to their job by `jobId`, not `title` and we haven't told Meteoris to use title. Nevertheless Meteoris has gone as far as it can.
+Now we need to get the correct value for the dropdown list.  We don't have the job title here because we already indicated that employees would be related to their job by `jobId`, not `title` and we haven't told Meteoris to use `title`. Nevertheless Meteoris has gone as far as it can with it.
 
 In this next image you can see that Meteoris has already obtained the record key for each Job; it just doesn't know which attribute to use.
 
 ![Employees](http://i.imgur.com/cdWM0Zi.png)
 
-The dropdown shows which record keys it has found and specifies which exact file to edit in order to obtain the correct text directly.  In the file, `client/views/employees/_form.html`, we find lines of code like these : 
+The dropdown shows which record keys it has found and specifies which exact file you have to edit in order to obtain the correct text directly.  In the file, `client/views/employees/_form.html`, we find lines of code like these : 
 
         <select id="jobId" class="form-control">
           <option value=""></option>
@@ -198,7 +198,7 @@ The dropdown shows which record keys it has found and specifies which exact file
           {{/each}}
         </select>
 
-The change is simple enough, replace {{name}} with {{title}} and delete the "training wheel" text : 
+The change is simple enough: replace {{name}} with {{title}} and delete the "training wheels" text : 
 
         <select id="jobId" class="form-control">
           <option value=""></option>
@@ -206,13 +206,6 @@ The change is simple enough, replace {{name}} with {{title}} and delete the "tra
             <option value="{{_id}}" {{selected ../jobId}}>{{title}}</option>
           {{/each}}
         </select>
-
-
- keysthat it is finding the recordSo the question is, "How do we fill it"?  For the time being, we will take the brute force approach and stuff the key directly in there, since our first priority is to prove the relations work.
-
-To get the key, we open up our MongoDB tools (here we're using Robomongo), search the job we want to use, copy it and paste it into the job form.  (Deep dark secret :: you can also get the ID from the URL when viewing or editing the Job record, eg,  http://yourMeteorServer.yourCompany.tld:3000/jobs/update/J4buiMvD9bPrAKkSe)
-
-![job record](http://i.imgur.com/U62YoyG.png)
 
 ![pasting ID](http://i.imgur.com/ScCxNkO.png)
 
