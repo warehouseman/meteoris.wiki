@@ -144,9 +144,9 @@ The points to notice are :
 
 The table in the bottom half of the page provides the target storage location of the five categories of  files which will be generated.  You can limit generation to a subset of those five.
 
-The next step is simply to press the Generate button. Give it a few moments to complete, then view the _jobs_ CRUDSS page at http://yourMeteorServer.yourCompany.tld:3000/jobs. 
+The next step is simply to press the Generate button. Give it a few moments to complete, then view the CRUDSS page for _jobs_ at http://yourMeteorServer.yourCompany.tld:3000/jobs. 
 
-Awesome! Your code just successfully generated. Easy right?
+With that done, you have a new Collection created in MongoDB and full management power over it.
 
 ![Jobs CRUDSS](http://i.imgur.com/rfjBxqq.png)
 
@@ -169,7 +169,9 @@ To do it, simply open up the `mugen` page again and fill the various fields as s
 
 For this collection we will have `name`, `jobId`, and `birthDate` fields.  The `name` field is treated the same as before, but the `jobId` field is special.  We fill the `Belongs to Collection` field with "Jobs".  This indicates that `jobId` is to be a foreign key on the `Jobs` collection.
 
-It is no coincidence that this looks just like the DDL of RDBMS systems; under the hood, Meteoris uses the Meteor package `aldeed:simple-schema` to enforce relational integrity.  Un-addressed at this point is the question of obtaining the correct key.  We will return to it shortly.
+It is no coincidence that this looks just like the DDL of RDBMS systems; under the hood, Meteoris uses the Meteor package `aldeed:simple-schema` to enforce relational integrity.
+
+**Caution** : Un-addressed at this point is the question of obtaining the correct key.  We will return to it shortly.
 
 Also interesting here, is the `birthDate` field.  When Mugen encounters a "Date" type, it generates all the code for a working "datepicker" widget.
 
