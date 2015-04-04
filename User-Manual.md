@@ -7,7 +7,7 @@ Meteoris is a Realtime Javascript Boilerplate and Code Generator built on the 
 ##Why Use Meteoris
 
 -   Generate CRUDSS (Create, Retrieve, Update, Delete, Sort and Search) code and templates directly from data definitions, saving yourself large amounts of repetitive hand coding.
--   Roles Based Access Control definition in your app.  User and Role CRUDSS is already done for you!
+-   Roles Based Access Control predefined in your app.  User and Role CRUDSS is already done for you!
 -   Provide MVC/MVVM/MVP boilerplate for meteor v.1.0.x+?
 -   Begin your development cycle with shared boilerplate _(standardized structure)_ maintained and kept up-to-date by the Meteoris community
 -   Start off with many of the best-known Meteor packages installed and being used properly by experienced developers.
@@ -89,7 +89,7 @@ To try it out, either go to `http://localhost:3000/mugen`, or use the menu as sh
 
 ![Starting MuGen](http://i.imgur.com/V5LXRFv.png)
 
-This is the *Meteoris UI Generator* a.k.a Mugen. It will generate a more or less complete set of files for a managing a new data base model. You simply enter some basic field definitions and press the "Generate" button.
+This is the *Meteoris UI Generator* a.k.a Mugen. It will generate a more or less complete set of files for managing a new data base model. You simply enter some basic field definitions and press the "Generate" button.
 
 **NOTE** : Be aware that Mugen is not yet a two-way tool.  For now, it generates the code then forgets
 everything about your data structure.  Obviously, it should work from pre-existing, or imported, field data in order later to regenerate the files with an updated data structure. <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=RSYJP7FJJ4V6Y" target="_blank"><img src="https://camo.githubusercontent.com/e14c85b542e06215f7e56c0763333ef1e9b9f9b7/68747470733a2f2f7777772e70617970616c6f626a656374732e636f6d2f656e5f55532f692f62746e2f62746e5f646f6e6174655f534d2e676966" alt="Donate" data-canonical-src="https://www.paypalobjects.com/id_ID/i/scr/pixel.gif" style="max-width:100%;"></a>
