@@ -267,7 +267,7 @@ Drop down the menu **Mugen** menu, select the **Role Collection** sub-menu and o
 
 Notice that this page, and the other Mugen submenu items, are CRUDSS pages too.  So, even though the code generator added records here, you are not dependant on it for that.
 
-The key to understanding Meteoris RBAC is the page _Mugen Role Actions_.  You get to it from the Role sub-menu of the Mugen menu.  It allows you to establish a named relation ("action") between a single user group and a single collection.  Intentionally, it is a grammatical construct: _Subject_, _Verb_, _Object_  ==>  `Group`, `Action`, `Collection`  ==>  "Anonymous" can "View" "Jobs. In your application's code you will need simply to ask if the user is allowed that action.  Internally Meteoris will determine two things: the action is allowed for the group and the user is a member.  The action is blocked unless both are true.
+The key to understanding Meteoris RBAC is the page _Mugen Role Actions_.  It allows you to establish a named relation ("action") between a single user group and a single collection.  Intentionally, it is a grammatical construct: _Subject_, _Verb_, _Object_  ==>  `Group`, `Action`, `Collection`  ==>  "Human Resources Manager" can "Update" "Jobs". In your application's code you will need simply to ask if the user is allowed that action.  Internally Meteoris will determine two things: a) the specific action on the collection is allowed for the group and b) the user is a member of it.  The action is blocked unless both are true.
 
 This diagram should make it more clear ...
 
@@ -316,6 +316,8 @@ We have now created a group and joined a user to it.  So we now have a **Subject
 ![UML](http://i.imgur.com/ZZLb0rA.png)
 
 ###Authorize a group to a collection
+
+Now we need a **Predicate**, which consists of a **Verb** that acts upon an **Object**.
 
 
 ###Join a user a group
