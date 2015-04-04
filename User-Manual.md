@@ -344,14 +344,14 @@ In the Views
 
 in the lib/collection
 
-![](images/image30.png)
+![](http://i.imgur.com/ruf5eEj.png)
 
 in the lib/collection/controller
 
-![](images/image29.png)
+![](http://i.imgur.com/ByWkiN0.png)
 
 in the servers
 
-![](images/image31.png)
+![](http://i.imgur.com/pfeMcPq.png)
 
 For more detailed look, You can watch my documentation video.
