@@ -304,6 +304,11 @@ Supply a name for the new role group, eg Human Resources Manager
 We can immediately add Users by clicking the green Insert button.
 
 ![UML](http://i.imgur.com/Dnef5cf.png)
+
+We have now created a group and joined a user to it.
+
+![UML](http://i.imgur.com/ZZLb0rA.png)
+
 ###Authorize a group to a collection
 ###Join a user a group
 ###Verify user's privileges.
