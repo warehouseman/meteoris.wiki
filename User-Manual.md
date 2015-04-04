@@ -217,7 +217,24 @@ Now we can get our hands dirty again with a tiny bit more coding.
 The page http://server:3000/employees/index provides clients (users) with a view into the Employees collection, so the corresponding source file can be found at the similarly named location client/views/employees/index.html.  This will be familiar to application developers who have used Ruby on
 Rails, Python Django or PHP frameworks like Yii or Laravel.
 
-Notice, of course, that this is not a complete HTML page.  Rather it is a Meteor template named `employeesIndex`.
+Notice, of course, that this is not a complete HTML page.  Rather it is a Meteor template named `employeesIndex`.  Find the table body tag `tbody` in the bottom half of the template, then look for `job.name` and replace it with `job.title`.
+
+        <tbody>
+            {{#each models}}
+            <tr>
+                <td><input type="checkbox" class="checkAll" value="{{_id}}"/></td>
+                <td>{{name}}</td>
+                <td>{{job.name}}</td>
+                <td>{{meteorisFormatter 'date' birthDate}}</td>
+                <td>{{createdUser.profile.name}}</td>
+                <td>
+                    <a href="{{pathFor 'employeesView'}}" class="btn btn-default"><i class="glyphicon glyphicon-eye-open"></i></a>
+                    <a href="{{pathFor 'employeesUpdate'}}" class="btn btn-default"><i class="glyphicon glyphicon-pencil"></i></a>
+                    <a id="btnRemove" class="btn btn-danger"><i class="glyphicon glyphicon-trash"></i></a>
+                </td>
+            </tr>
+            {{/each}}
+        </tbody>
 
 ![employee view index before](http://i.imgur.com/1DtlYus.png)
 
