@@ -325,9 +325,14 @@ We will not edit the collection list; it is there primarily as a reference.  To 
 
 ![UML](http://i.imgur.com/FRP5IxD.png)
 
-This CRUDSS management page let's us work on all the allowed actions for a given group on a given collection, in this case admin may index, view, insert, update and remove records of the user collection.
+This CRUDSS management page let's us work on all the allowed actions for a given group on a given collection, in this case `admin` may `index`, `view`, `insert`, `update` and `remove` records of the `user` collection.
 
 ![admin user role action list](http://i.imgur.com/6kc2ilg.png)
+
+Our immediate task is to declare that admin may insert and update the collection jobs.  Selecting `Human Resources Manager` from the top dropdown, `jobs` from the second and clicking _Search_ shows that no action relations have been defined.
+
+![HRManJobsActions](http://i.imgur.com/eB6sBht.png)
+
 
 ###Join a user a group
 ###Verify user's privileges.
