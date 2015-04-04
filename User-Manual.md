@@ -269,10 +269,12 @@ This diagram should make it more clear ...
 
 As the diagram suggests we need four (4) CRUDSS pages and corresponding collections : 
 
-1. Collection Names
-1. Role Actions
-1. User Groups
-1. Users
+    What it is | Mugen Name for it | Menu >> Submenu | URL
+    --- | --- | --- | ---
+    list of names of collections | Mugen Role Collections | Role Collection | /mugenRoleCollections/index
+    list of names of groups | Mugen Role Groups | Mugen >> Role Group | /mugenRoleGroups/index
+    named relations between roles and collections | Mugen Role Actions | Mugen >> Role | /mugenRoleActions/manage
+    list of users  | Users | Users | /users/index
 
 Ok, now We'll describe 3 menu from Mugen Role, which are Role, Role Collection, and Role Group. Role collection have been explained above. Now We'll explain about Role Group. Before it, take a look at Mugen Role Group menu.
 
