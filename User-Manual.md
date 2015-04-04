@@ -235,110 +235,38 @@ Notice, of course, that this is not a complete HTML page.  Rather it is a Meteor
             {{/each}}
         </tbody>
 
-![employee view index after](http://i.imgur.com/SVdkePG.png)
-
 Having made that change, the employee index should now look like the next image, with the correctly displayed job title -- not just an id.
 
 ![corrected table](http://i.imgur.com/dYFHv3U.png)
 
 It should be evident that all the hard, error-prone, donkey work of developing a CRUD page, is handled generically by Mugen.  Compare that to the tedium of hand-coding jQuery widgets to create similar pages -- over and over again!
 
-![attribute definition](http://i.imgur.com/S2X4SlP.png)
+# Role Based Access Control (RBAC)
 
-        Don't forget We still have a duty to make Our User don't
-manually insert the id when inserting Employees. So, open up your code
-again at clients/views/employees/\_form.html. (\_form.html here are used
-by insert and update action). The default code will look like this.
-
-![employee data form code](http://i.imgur.com/HDgdZ7V.png)
-
-        To make it aligned correctly, just use Your favorite IDE. In
-this documentation I am using Netbeans IDE and just press alt+shift+f,
-then the code will be aligned correctly automatically. Then let's get
-our hand dirty again, change the highlighted code below which is still
-an input text to dropdown list.
-
-![the line to edit](http://i.imgur.com/L3kGpYo.png)
-
-        change the code to dropdown list like the code below.
-
-![drop-down code](http://i.imgur.com/91FlEGn.png)
-
-        on the above code We can clearly see that we loop through "jobs"
-(\#each jobs). So we need a helper to get the jobs collection. Open up
-"client/view/employees/\_form.js" and add this code.
-
-![job finder code](http://i.imgur.com/01tJLSl.png)
-
-                We already get all jobs, so don't forget to change the
-controller with subscribing the jobs collection. In this doc We'll just
-subscribe all Jobs. This is not a good idea though, You better using
-auto completer and subscribe the data only what You need. But it's ok
-for now. Open up "lib/controllers/EmployeesController.js" and add this
-code.
-
-![employee subscribes to jobs](http://i.imgur.com/gX6T7cX.png)
-
-Ok, now when We look at the form again it will look like this.
-
-![dropdown working](http://i.imgur.com/IYk6RtC.png)
-
-        Cool, now the User able to choose the job easily from dropdown.
-In the next version of meteoris I think I'll update this automatically
-to dropdown, so You don't have to make Your hand dirty again. Anyway
-that's the Code Generator power from Meteoris. Hope You like it.
-
-Meteoris - Role Based Access Control (RBAC)
-
-        Role-based access control (RBAC) is a method of regulating
-access to computer or network resources based on the roles of individual
-users within an enterprise. In this context, access is the ability of an
-individual user to perform a specific task, such as view, create, or
-modify a file. Roles are defined according to job competency, authority,
-and responsibility within the enterprise.
+Role-based access control (RBAC) is a method of regulating access to computer or network resources based on the roles of individual users within an enterprise. In this context, access is the ability of an individual user to perform a specific task, such as view, create, or modify a file. Roles are defined according to job competency, authority, and responsibility within the enterprise.
 
 ([http://searchsecurity.techtarget.com/definition/role-based-access-control-RBAC](http://www.google.com/url?q=http%3A%2F%2Fsearchsecurity.techtarget.com%2Fdefinition%2Frole-based-access-control-RBAC&sa=D&sntz=1&usg=AFQjCNGhIk-MisjLeOSJ08tBOghQ2q4mwQ)).
 
-        Meteoris comes with this feature in graphical user interface
-rather than code it manually. Of course it will make Your development
-time faster and easier. We'll dive into the basic knowledge about RBAC
-in meteoris.
+Meteoris provides RBAC management via graphical user interface rather than leave you with manual coding.  It's another generic task, practically identical from one app to another, that you should not have to do.  
 
-        Try to logging out from the app, and now We are detected as
-anonymous User by the system. But We are still able to access
-http://localhost:3000/jobs/index right? Not only that, We also able to
-access http://localhost:3000/jobs/view. But when We go to
-http://localhost:3000/jobs/update We'll redirected to 403 or forbidden
-page. It will be the same when We try to access insert and remove
-action.
+If you logout now, you will find you still have partial anonymous access. URLs like `http://localhost:3000/jobs/index` and `http://localhost:3000/jobs/view`, while  `http://localhost:3000/jobs/update` redirects to the `Error 403` handler page. The same will happen if you try to access insert and remove action.
 
-![](images/image24.png)
+![403 page](http://i.imgur.com/vP7h8PF.png)
 
-        To be able accessing that page, We need to be logged in. We'll
-login again using admin@meteoris.me. Tadaa, we can access the update,
-insert, and remove actions. I hope You already understand the basic
-concept of RBAC from this example.
+Login using `admin@meteoris.me` and all actions become available again. That is RBAC from the user's view point. Now we'll look inside to see how it is done in Meteor, and how Meteoris makes it easier still. 
 
-        Wait, You must be asking me how's that happen? Try to open up
-mugen -\> mugen role collection menu, and You'll see that "jobs" and
-"employees" collection already registered automatically. They were
-registered to Mugen Role Collection right after We generated the code.
+Drop down the menu **Mugen** menu select the **Role Collection** sub-menu and observe that the role  collections "jobs" and "employees" have already been registered by the code generator.
 
-![](images/image13.png)
+![roles collection](http://i.imgur.com/g9doqeU.png)
 
-        Now You must be asking me again. How if We don't want to use
-Crudss Generator. We can't have Mugen role collection? Of course You
-can, just manually insert using insert button above, and You are ready
-to go. The Mugen Role Collection basically just a group of collection
-that our application have, and each of them have it's own action. I'll
-describe it more detail later.
+Notice that this page, and the other Mugen submenu items, are CRUDSS pages too.  So, even though the code generaotr added records here, you do not have to depend on it for that.
 
-        Ok, now We'll describe 3 menu from Mugen Role, which are Role,
+Ok, now We'll describe 3 menu from Mugen Role, which are Role,
 Role Collection, and Role Group. Role collection have been explained
 above. Now We'll explain about Role Group. Before it, take a look at
 Mugen Role Group menu.
 
-![](images/image12.png)
+![role groups](http://i.imgur.com/SACysCE.png)
 
 On the above image, We have two default group, @ and admin. @ means the
 logged in user while admin means the administrator or top food chain in
@@ -346,7 +274,7 @@ this app. The last one is Mugen Role Actions, here You can set what
 action from what collection which users in a group can access. Maybe a
 little confusing, so just take look at the image below.
 
-![](images/image11.png)
+![UML](http://i.imgur.com/NUtD6or.png)
 
 I think u can easily understand this.
 
