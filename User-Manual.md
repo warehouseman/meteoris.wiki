@@ -331,7 +331,7 @@ This CRUDSS management page let's us work on all the allowed actions for a given
 
 ![admin user role action list](http://i.imgur.com/6kc2ilg.png)
 
-Our immediate task is to declare that `admin` may `insert` and `update` records in the the collection `jobs`.  Selecting `Human Resources Manager` from the top dropdown, `jobs` from the second and clicking _Search_ shows that no action relations have been defined.
+Our immediate task is to declare that `Human Resources Manager` may `insert` and `update` records in the the collection `jobs`.  Selecting `Human Resources Manager` from the top dropdown, `jobs` from the second and clicking _Search_ shows that no action relations have been defined.
 
 ![HRManJobsActions](http://i.imgur.com/eB6sBht.png)
 
