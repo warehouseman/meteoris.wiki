@@ -321,10 +321,13 @@ Now we need a **Predicate**, which consists of a **Verb** that acts upon an **Ob
 
 ![role collections](http://i.imgur.com/v2Yle4A.png)
 
-We will not edit the collection list; it is there primarily as a reference.  To define our **Verb** we must use Mugen Role Groups.
+We will not edit the collection list; it is there primarily as a reference.  To define our **Verb** we must use Mugen Role Actions (from Mugen >> Role).
 
-![UML](http://i.imgur.com/v2Yle4A.png)
+![UML](http://i.imgur.com/FRP5IxD.png)
 
+This CRUDSS management page let's us work on all the allowed actions for a given group on a given collection, in this case admin may index, view, insert, update and remove records of the user collection.
+
+![admin user role action list](http://i.imgur.com/6kc2ilg.png)
 
 ###Join a user a group
 ###Verify user's privileges.
