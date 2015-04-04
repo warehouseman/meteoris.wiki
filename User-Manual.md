@@ -189,7 +189,11 @@ In this next image you can see that Meteoris has already obtained the record key
 
 ![Employees](http://i.imgur.com/cdWM0Zi.png)
 
-The dropdown shows a bit of helper text instead of a list of job titles.  It says, "_Using jobs.name here for record "Blaa9612Blaaa". Correct it in the file : client/views/employees/_form.html_". This demonstrates that the application is working and has successfully read job record IDs from the database. It also points directly to the file that needs to be edited. All that remains is to search for that text within then file, in order to get to exactly the line requiring attention.
+The dropdown shows a bit of helper text instead of a list of job titles.  It says...
+
+> _Using jobs.name here for record "Blaa9612Blaaa". Correct it in the file : client/views/employees/_form.html_
+
+This demonstrates that the application is working and has successfully read job record IDs from the database. It also points directly to the file that needs to be edited. All that remains is to search for that text within then file, in order to get to exactly the line requiring attention.
 
 In the file, `client/views/employees/_form.html`, we find lines of code like these : 
 
