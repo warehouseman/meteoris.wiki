@@ -267,11 +267,11 @@ This diagram should make it more clear ...
 
 ![UML](http://i.imgur.com/YJm6pnx.png)
 
-As the diagram suggests we need four (4) CRUDSS pages and corresponding collections : 
+As the diagram suggests we need four CRUDSS pages and corresponding collections : 
 
     What it is | Mugen Name for it | Menu >> Submenu | URL
     --- | --- | --- | ---
-    list of names of collections | Mugen Role Collections | Role Collection | /mugenRoleCollections/index
+    list of names of collections | Mugen Role Collections | Mugen >> Role Collection | /mugenRoleCollections/index
     list of names of groups | Mugen Role Groups | Mugen >> Role Group | /mugenRoleGroups/index
     named relations between roles and collections | Mugen Role Actions | Mugen >> Role | /mugenRoleActions/manage
     list of users  | Users | Users | /users/index
@@ -294,34 +294,34 @@ You can easily change the user profile
 
 first open you meteoris and log in to it
 
-![](images/image09.png)
+![](http://i.imgur.com/VlY8cC0.png)
 
 Click on profile
 
-![](images/image07.png)
+![](http://i.imgur.com/NlbVWji.png)
 
 You'll see the access still forbidden coz I'm login with user demo, now
 click on the mugen menu and click on role to give access to the user
 demo
 
-![](images/image05.png)
+![](http://i.imgur.com/mWTAVM5.png)
 
 After role is open, you can choose group to give the authentication
 
-![](images/image03.png)
+![](http://i.imgur.com/4uVx5MT.png)
 
 choose @ and choose user and search it, it will respond nothing
 
-![](images/image02.png)
+![](http://i.imgur.com/Tjj9sem.png)
 
 Type on the Add New Action Name and type Profile and save it
 
-![](images/image01.png)
+![](http://i.imgur.com/0oIKRMk.png)
 
 Now you able to access the profile page and you can change your profile
 as you wish.
 
-![](images/image00.png)
+![](http://i.imgur.com/L5CbKL8.png)
 
 Meteoris - Generated Code Review
 
@@ -330,17 +330,17 @@ structured code like ruby.
 
 See this example for jobs
 
-![](images/image32.png)
+![](http://i.imgur.com/lbpwsQp.png)
 
 This generated code are:
 
 In the routers
 
-![](images/image34.png)
+![](http://i.imgur.com/JriglH6.png)
 
 In the Views
 
-![](images/image33.png)
+![](http://i.imgur.com/piIEsgS.png)
 
 in the lib/collection
 
