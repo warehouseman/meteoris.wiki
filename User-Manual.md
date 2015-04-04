@@ -241,13 +241,13 @@ Having made that change, the employee index should now look like the next image,
 
 It should be evident that all the hard, error-prone, donkey work of developing a CRUD page, is handled generically by Mugen.  Compare that to the tedium of hand-coding jQuery widgets to create similar pages -- over and over again!
 
-# Role Based Access Control (RBAC)
+##Role Based Access Control (RBAC)
 
 Role-based access control (RBAC) is a method of regulating access to computer or network resources based on the roles of individual users within an enterprise. In this context, access is the ability of an individual user to perform a specific task, such as view, create, or modify a file. Roles are defined according to job competency, authority, and responsibility within the enterprise.
 
 ([http://searchsecurity.techtarget.com/definition/role-based-access-control-RBAC](http://www.google.com/url?q=http%3A%2F%2Fsearchsecurity.techtarget.com%2Fdefinition%2Frole-based-access-control-RBAC&sa=D&sntz=1&usg=AFQjCNGhIk-MisjLeOSJ08tBOghQ2q4mwQ)).
 
-Meteoris provides RBAC management via graphical user interface rather than leave you with manual coding.  It's another generic task, practically identical from one app to another, that you should not have to do.  
+It's another generic task that's almost identical from one app to another.  You should not have to do it.   To help ensure you "DRY" (don't repeat yourself), Meteoris provides RBAC management via graphical user interface rather than leave you with manual coding.  
 
 If you logout now, you will find you still have partial anonymous access. URLs like `http://localhost:3000/jobs/index` and `http://localhost:3000/jobs/view`, while  `http://localhost:3000/jobs/update` redirects to the `Error 403` handler page. The same will happen if you try to access insert and remove action.
 
