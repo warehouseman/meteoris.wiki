@@ -276,6 +276,22 @@ As the diagram suggests we need four CRUDSS pages and corresponding collections 
     named relations between roles and collections | Mugen Role Actions | Mugen >> Role | /mugenRoleActions/manage
     list of users  | Users | Users | /users/index
 
+##RBAC Usage scenrio
+
+Let's now walk through a typical authorization scenario with the following steps : 
+
+1. Define an authority group
+1. Allocate authorized actions by the group to a specific collection
+1. Join a user to that group
+1. Check that the user **can** do as authorized and also **cannot** do what is **not** authorized.
+
+
+
+***
+
+***
+
+
 Ok, now We'll describe 3 menu from Mugen Role, which are Role, Role Collection, and Role Group. Role collection have been explained above. Now We'll explain about Role Group. Before it, take a look at Mugen Role Group menu.
 
 ![role groups](http://i.imgur.com/SACysCE.png)
