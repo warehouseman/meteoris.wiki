@@ -285,10 +285,20 @@ Let's now walk through a typical authorization scenario with the following steps
 1. Join a user to that group
 1. Check that the user **can** do as authorized and also **cannot** do what is **not** authorized.
 
+The steps in each case need almost no explanantion.
+
 ###Define an authority group
 
+From the Mugen menu open Role Group, or visit [http://localhost:3000/mugenRoleGroups/index](http://localhost:3000/mugenRoleGroups/index)
+
 ![UML](http://i.imgur.com/O9lFL2Q.png)
+
+Click the green insert button
+
 ![UML](http://i.imgur.com/4pFOpkR.png)
+
+Supply a name for the new role group, eg Human Resources Manager
+
 ![UML](http://i.imgur.com/udGAvA1.png)
 ![UML](http://i.imgur.com/.png)
 ###Authorize a group to a collection
