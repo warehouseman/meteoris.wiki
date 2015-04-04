@@ -189,7 +189,9 @@ In this next image you can see that Meteoris has already obtained the record key
 
 ![Employees](http://i.imgur.com/cdWM0Zi.png)
 
-The dropdown shows which record keys it has found and specifies which exact file you have to edit in order to obtain the correct text directly.  In the file, `client/views/employees/_form.html`, we find lines of code like these : 
+The dropdown shows a bit of helper text instead of a list of job titles.  It says, "Using jobs.name here for record "Blaa9612Blaaa". Correct it in the file : client/views/employees/_form.html". This demonstrates that the application is working and has successfully read job record IDs from the database. It also points directly to the file that needs to be edited. All that remains is to search for that text within then file, in order to get to exactly the line requiring attention.
+
+In the file, `client/views/employees/_form.html`, we find lines of code like these : 
 
         <select id="jobId" class="form-control">
           <option value=""></option>
@@ -285,7 +287,7 @@ Let's now walk through a typical authorization scenario with the following steps
 1. Join a user to that group
 1. Check that the user **can** do as authorized and also **cannot** do what is **not** authorized.
 
-The steps in each case need almost no explanantion.
+The steps in each case need almost no explanation.
 
 ###Define an authority group
 
@@ -305,11 +307,13 @@ Fill in the details, select the appropriate group and hit the green Submit butto
 
 ![UML](http://i.imgur.com/Dnef5cf.png)
 
-We have now created a group and joined a user to it.
+We have now created a group and joined a user to it.  So we now have a **Subject** for our grammatical structure. 
 
 ![UML](http://i.imgur.com/ZZLb0rA.png)
 
 ###Authorize a group to a collection
+
+
 ###Join a user a group
 ###Verify user's privileges.
 
