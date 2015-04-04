@@ -297,27 +297,31 @@ The steps in each case need almost no explanation.
 
 From the Mugen menu open Role Group, or visit [http://localhost:3000/mugenRoleGroups/index](http://localhost:3000/mugenRoleGroups/index), then click the green insert button.
 
-![UML](http://i.imgur.com/O9lFL2Q.png)
+![view groups](http://i.imgur.com/O9lFL2Q.png)
 
 Supply a name for the new role group, eg Human Resources Manager, then click the green Submit button
 
-![UML](http://i.imgur.com/4pFOpkR.png)
+![create group](http://i.imgur.com/4pFOpkR.png)
 
 We can immediately add Users by clicking the green Users Insert button.
 
-![UML](http://i.imgur.com/udGAvA1.png)
+![view group](http://i.imgur.com/udGAvA1.png)
 
 Fill in the details, select the appropriate group and hit the green Submit button.
 
-![UML](http://i.imgur.com/Dnef5cf.png)
+![insert user](http://i.imgur.com/Dnef5cf.png)
 
 We have now created a group and joined a user to it.  So we now have a **Subject** for our grammatical structure. 
 
-![UML](http://i.imgur.com/ZZLb0rA.png)
+![user list](http://i.imgur.com/ZZLb0rA.png)
 
 ###Authorize a group to a collection
 
-Now we need a **Predicate**, which consists of a **Verb** that acts upon an **Object**.  We defined our `Employees` object earlier using our CRUDSS tools.  The list of all collections looks like this :+1:  
+Now we need a **Predicate**, which consists of a **Verb** that acts upon an **Object**.  We defined our `Employees` object earlier using our CRUDSS tools.  The list of all collections looks like this :   
+
+![role collections](http://i.imgur.com/v2Yle4A.png)
+
+We will not edit the collection list; it is there primarily as a reference.  To define our **Verb** we must use Mugen Role Groups.
 
 ![UML](http://i.imgur.com/v2Yle4A.png)
 
