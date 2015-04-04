@@ -317,7 +317,9 @@ We have now created a group and joined a user to it.  So we now have a **Subject
 
 ###Authorize a group to a collection
 
-Now we need a **Predicate**, which consists of a **Verb** that acts upon an **Object**.
+Now we need a **Predicate**, which consists of a **Verb** that acts upon an **Object**.  We defined our `Employees` object earlier using our CRUDSS tools.  The list of all collections looks like this :+1:  
+
+![UML](http://i.imgur.com/v2Yle4A.png)
 
 
 ###Join a user a group
