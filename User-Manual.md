@@ -210,7 +210,7 @@ The change is simple enough: replace {{name}} with {{title}} and delete the "tra
 
 We have an employee inserted successfully, albeit with the job title still blank, as the next image shows.  Hence the next task ...
 
-![](http://i.imgur.com/QErk4Qb.png)
+![missing job title](http://i.imgur.com/IlR5c4f.png)
 
 Now we can get our hands dirty again with a tiny bit more coding. 
 
@@ -235,10 +235,6 @@ Notice, of course, that this is not a complete HTML page.  Rather it is a Meteor
             </tr>
             {{/each}}
         </tbody>
-
-![employee view index before](http://i.imgur.com/1DtlYus.png)
-
-Examining this `employeesIndex` template, we see that the "Job" column refers to the `jobId` attribute of the `Employee` collection.  Our next task is to change it to display "job.title" instead; the `title` attribute of the `Job` collection.
 
 ![employee view index after](http://i.imgur.com/SVdkePG.png)
 
