@@ -287,8 +287,8 @@ As the diagram suggests we need four CRUDSS pages and corresponding collections 
 Let's now walk through a typical authorization scenario with the following steps : 
 
 1. Define an authority group
-1. Allocate authorized actions by the group to a specific collection
 1. Join a user to that group
+1. Allocate authorized actions by the group to a specific collection
 1. Check that the user **can** do as authorized and also **cannot** do what is **not** authorized.
 
 The steps in each case need almost no explanation.
@@ -302,6 +302,8 @@ From the Mugen menu open Role Group, or visit [http://localhost:3000/mugenRoleGr
 Supply a name for the new role group, eg Human Resources Manager, then click the green Submit button
 
 ![create group](http://i.imgur.com/4pFOpkR.png)
+
+###Join a user a group.
 
 We can immediately add Users by clicking the green Users Insert button.
 
@@ -329,12 +331,15 @@ This CRUDSS management page let's us work on all the allowed actions for a given
 
 ![admin user role action list](http://i.imgur.com/6kc2ilg.png)
 
-Our immediate task is to declare that admin may insert and update the collection jobs.  Selecting `Human Resources Manager` from the top dropdown, `jobs` from the second and clicking _Search_ shows that no action relations have been defined.
+Our immediate task is to declare that `admin` may `insert` and `update` records in the the collection `jobs`.  Selecting `Human Resources Manager` from the top dropdown, `jobs` from the second and clicking _Search_ shows that no action relations have been defined.
 
 ![HRManJobsActions](http://i.imgur.com/eB6sBht.png)
 
+We can declare action relations using the "Add new Action Name" field, and clicking _Save_.
 
-###Join a user a group
+![added HRMan insert job](http://i.imgur.com/cGa19Af.png)
+
+
 ###Verify user's privileges.
 
 ***
