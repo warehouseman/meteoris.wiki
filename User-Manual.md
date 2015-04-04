@@ -285,7 +285,14 @@ Let's now walk through a typical authorization scenario with the following steps
 1. Join a user to that group
 1. Check that the user **can** do as authorized and also **cannot** do what is **not** authorized.
 
+###Define an authority group
 
+![UML](http://i.imgur.com/YJm6pnx.png)
+
+
+###Authorize a group to a collection
+###Join a user a group
+###Verify user's privileges.
 
 ***
 
