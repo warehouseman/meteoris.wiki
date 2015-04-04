@@ -287,9 +287,10 @@ Let's now walk through a typical authorization scenario with the following steps
 
 ###Define an authority group
 
-![UML](http://i.imgur.com/YJm6pnx.png)
-
-
+![UML](http://i.imgur.com/O9lFL2Q.png)
+![UML](http://i.imgur.com/4pFOpkR.png)
+![UML](http://i.imgur.com/udGAvA1.png)
+![UML](http://i.imgur.com/.png)
 ###Authorize a group to a collection
 ###Join a user a group
 ###Verify user's privileges.
