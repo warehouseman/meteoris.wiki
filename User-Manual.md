@@ -261,7 +261,11 @@ Drop down the menu **Mugen** menu, select the **Role Collection** sub-menu and o
 
 Notice that this page, and the other Mugen submenu items, are CRUDSS pages too.  So, even though the code generator added records here, you are not dependant on it for that.
 
-The key to understanding Meteoris RBAC is the page _Mugen Role Actions_.  You get to it from the Role sub-menu of the Mugen menu.  It allows you to establish a named relation ("action") between a single user group and a single collection.  You can understand it as a grammatical construct: Subject, Verb, Object  ==>  Group, Action, Collection. In your application's code you will need simply to ask if the user is allowed that action.  Internally Meteoris will determine two things, the action is allowed for the group and the user is a member.  The action is blocked unless both are true.
+The key to understanding Meteoris RBAC is the page _Mugen Role Actions_.  You get to it from the Role sub-menu of the Mugen menu.  It allows you to establish a named relation ("action") between a single user group and a single collection.  You can understand it as a grammatical construct: Subject, Verb, Object  ==>  Group, Action, Collection. In your application's code you will need simply to ask if the user is allowed that action.  Internally Meteoris will determine two things: the action is allowed for the group and the user is a member.  The action is blocked unless both are true.
+
+This diagram should make it more clear ...
+
+![UML](http://i.imgur.com/YJm6pnx.png)
 
 
 Ok, now We'll describe 3 menu from Mugen Role, which are Role, Role Collection, and Role Group. Role collection have been explained above. Now We'll explain about Role Group. Before it, take a look at Mugen Role Group menu.
@@ -273,8 +277,6 @@ logged in user while admin means the administrator or top food chain in
 this app. The last one is Mugen Role Actions, here You can set what
 action from what collection which users in a group can access. Maybe a
 little confusing, so just take look at the image below.
-
-![UML](http://i.imgur.com/NUtD6or.png)
 
 I think u can easily understand this.
 
