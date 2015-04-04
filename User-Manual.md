@@ -289,23 +289,21 @@ The steps in each case need almost no explanantion.
 
 ###Define an authority group
 
-From the Mugen menu open Role Group, or visit [http://localhost:3000/mugenRoleGroups/index](http://localhost:3000/mugenRoleGroups/index)
+From the Mugen menu open Role Group, or visit [http://localhost:3000/mugenRoleGroups/index](http://localhost:3000/mugenRoleGroups/index), the click the green insert button.
 
 ![UML](http://i.imgur.com/O9lFL2Q.png)
 
-Click the green insert button
+Supply a name for the new role group, eg Human Resources Manager
 
 ![UML](http://i.imgur.com/4pFOpkR.png)
 
-Supply a name for the new role group, eg Human Resources Manager
+We can immediately add Users by clicking the green Insert button.
 
 ![UML](http://i.imgur.com/udGAvA1.png)
 
-We can immediately add Users by clicking the green Insert button.
+We have now created a group and joined a user to it.
 
 ![UML](http://i.imgur.com/Dnef5cf.png)
-
-We have now created a group and joined a user to it.
 
 ![UML](http://i.imgur.com/ZZLb0rA.png)
 
