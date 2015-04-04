@@ -249,22 +249,22 @@ Role-based access control (RBAC) is a method of regulating access to computer or
 
 It's another generic task that's almost identical from one app to another.  You should not have to do it.   To help ensure you "DRY" (don't repeat yourself), Meteoris provides RBAC management via graphical user interface rather than leave you with manual coding.  
 
-If you logout now, you will find you still have partial anonymous access. URLs like `http://localhost:3000/jobs/index` and `http://localhost:3000/jobs/view`, while  `http://localhost:3000/jobs/update` redirects to the `Error 403` handler page. The same will happen if you try to access insert and remove action.
+If you logout now, you will find you still have partial anonymous access. URLs like `http://localhost:3000/jobs/index` and `http://localhost:3000/jobs/view` remain accesible, while  `http://localhost:3000/jobs/update` redirects to the `Error 403` handler page. The same will happen if you try to access insert and remove action.
 
 ![403 page](http://i.imgur.com/vP7h8PF.png)
 
 Login using `admin@meteoris.me` and all actions become available again. That is RBAC from the user's view point. Now we'll look inside to see how it is done in Meteor, and how Meteoris makes it easier still. 
 
-Drop down the menu **Mugen** menu select the **Role Collection** sub-menu and observe that the role  collections "jobs" and "employees" have already been registered by the code generator.
+Drop down the menu **Mugen** menu, select the **Role Collection** sub-menu and observe that the role  collections "jobs" and "employees" have already been registered by the code generator.
 
 ![roles collection](http://i.imgur.com/g9doqeU.png)
 
-Notice that this page, and the other Mugen submenu items, are CRUDSS pages too.  So, even though the code generaotr added records here, you do not have to depend on it for that.
+Notice that this page, and the other Mugen submenu items, are CRUDSS pages too.  So, even though the code generator added records here, you are not dependant on it for that.
 
-Ok, now We'll describe 3 menu from Mugen Role, which are Role,
-Role Collection, and Role Group. Role collection have been explained
-above. Now We'll explain about Role Group. Before it, take a look at
-Mugen Role Group menu.
+The key to understanding Meteoris RBAC is the page _Mugen Role Actions_.  You get to it from the Role sub-menu of the Mugen menu.  It allows you to establish a named relation ("action") between a single user group and a single collection.  You can understand it as a grammatical construct: Subject, Verb, Object  ==>  Group, Action, Collection. In your application's code you will need simply to ask if the user is allowed that action.  Internally Meteoris will determine two things, the action is allowed for the group and the user is a member.  The action is blocked unless both are true.
+
+
+Ok, now We'll describe 3 menu from Mugen Role, which are Role, Role Collection, and Role Group. Role collection have been explained above. Now We'll explain about Role Group. Before it, take a look at Mugen Role Group menu.
 
 ![role groups](http://i.imgur.com/SACysCE.png)
 
