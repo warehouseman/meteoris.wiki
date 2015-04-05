@@ -342,57 +342,18 @@ We can declare action relations using the "Add new Action Name" field, and click
 
 ###Verify user's privileges.
 
-***
+There are 5 general privileges (actions) you can specify:
+* index - see the list of all collection members
+* view - see all details each collection members
+* insert - create a new collection member
+* update - alter any existing collection member
+* remove - delete any existing  collection member
+
+However, some collections have special privileges, eg, all users may view their own profile.
 
 ***
 
-
-Ok, now We'll describe 3 menu from Mugen Role, which are Role, Role Collection, and Role Group. Role collection have been explained above. Now We'll explain about Role Group. Before it, take a look at Mugen Role Group menu.
-
-![role groups](http://i.imgur.com/SACysCE.png)
-
-On the above image, We have two default group, @ and admin. @ means the
-logged in user while admin means the administrator or top food chain in
-this app. The last one is Mugen Role Actions, here You can set what
-action from what collection which users in a group can access. Maybe a
-little confusing, so just take look at the image below.
-
-I think u can easily understand this.
-
-Change User Profile
-
-You can easily change the user profile
-
-first open you meteoris and log in to it
-
-![](http://i.imgur.com/VlY8cC0.png)
-
-Click on profile
-
-![](http://i.imgur.com/NlbVWji.png)
-
-You'll see the access still forbidden coz I'm login with user demo, now
-click on the mugen menu and click on role to give access to the user
-demo
-
-![](http://i.imgur.com/mWTAVM5.png)
-
-After role is open, you can choose group to give the authentication
-
-![](http://i.imgur.com/4uVx5MT.png)
-
-choose @ and choose user and search it, it will respond nothing
-
-![](http://i.imgur.com/Tjj9sem.png)
-
-Type on the Add New Action Name and type Profile and save it
-
-![](http://i.imgur.com/0oIKRMk.png)
-
-Now you able to access the profile page and you can change your profile
-as you wish.
-
-![](http://i.imgur.com/L5CbKL8.png)
+***
 
 Meteoris - Generated Code Review
 
