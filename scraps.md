@@ -1,3 +1,14 @@
+## About the command line scripts
+
+In the root directory, you will fin three non-typical scripts (for a Meteor project) : 
+*  devRun.sh
+*  productionPackager.sh
+*  utilsJson.sh
+
+
+
+
+
 ![job record](http://i.imgur.com/U62YoyG.png)
 
 ![pasting ID](http://i.imgur.com/ScCxNkO.png)
