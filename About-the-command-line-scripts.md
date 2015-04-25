@@ -7,13 +7,19 @@ In the root directory, you will find three non-standard scripts :
 1. productionPackager.sh
 
 #### Purpose
-The purpose of the scripts is to "normalize" your project configuration settings into a single file: **settings.json**.  When you run `meteor` on the command line, you must set up environment variables in your profile.  This may not be convenient if you switch frequently from one project to another.  Also, when you build for deployment to a pre-production server you may want different settings.
+The purpose of these scripts is to "normalize" your project configuration settings into exactly one single file: **settings.json**.  When you run `meteor` on the command line, you often need to set up environment variables, like MONGO_URL, in your profile.  This may not be convenient if you switch frequently from one project to another.  Also, when you build for deployment to a pre-production server you may want different settings.
 
-Most developers handle this in their IDE.  If you are comfortable with Linux shell scripts, you may want to use these as a starting point, and adapt to your needs.
+Most developers handle this in their IDE, but if you are comfortable with Linux shell scripts, you may want to use these ones as a starting point, and adapt to your needs.
 
 #### Description
 The latter two scripts use functions from the first one: **utilsJson.sh**, to obtain shell variables from your **settings.json** file.  You will need to install `jq`.
 
-The second script, **devRun.sh**, executes `meteor  --settings=settings.json`, but first it adjusts your execution environment according to any special criteria you specify in settings.json, eg to use Cucumber &/or Mocha testing with Velocity.
+The second script, **devRun.sh**, executes `meteor  --settings=settings.json`, but first it adjusts your execution environment according to meet any special criteria you specify in settings.json, eg to use Cucumber &/or Mocha testing with Velocity.
 
-The third script, **productionPackager.sh**, guides you through all the required steps to make an apk file ready for deployment to the Google Play Store, or to host as an _unauthenticated app_ for download from your own server. It also builds a _tar.gz_ of your project for you to upload.
+The third script, **productionPackager.sh**, guides you through all the required steps to make an apk file ready for deployment to the Google Play Store, or to host an _unauthenticated app_ for download from your own server. Moreover, it builds a _tar.gz_ of your project ready for you to upload.
+
+#### Server side scripts
+**productionPackager.sh** uses Remote Procedure Calls (RPC) via Secure SHell (SSH) to install and start your application running.  It does not know anything about NGinx and SSL certificates nor will it help mess with settings of Nodejs or MongoDB,  You have to have done that already.   The three scripts are : 
+
+1. installProj.sh <tar.gz name> <apk name> - unpack and relocate artifacts ready for execution
+2. fixRunEnv.sh - 
