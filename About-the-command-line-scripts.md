@@ -19,7 +19,7 @@ The second script, **devRun.sh**, executes `meteor  --settings=settings.json`, b
 The third script, **productionPackager.sh**, guides you through all the required steps to make an apk file ready for deployment to the Google Play Store, or to host an _unauthenticated app_ for download from your own server. Moreover, it builds a _tar.gz_ of your project ready for you to upload.
 
 #### Server side scripts
-**productionPackager.sh** uses Remote Procedure Calls (RPC) via Secure SHell (SSH) to install and start your application running.  It does not know anything about NGinx and SSL certificates nor will it help mess with settings of Nodejs or MongoDB,  You have to have done that already.   The three scripts are : 
+**productionPackager.sh** uses Remote Procedure Calls (RPC) via Secure SHell (SSH) to install and start your application running.  It does not know anything about NGinx and SSL certificates nor will it help mess with settings of Nodejs or MongoDB,  You have to have done that already.   The [three scripts](https://gist.github.com/martinhbramwell/1e95dab33a03174f8cef) are : 
 
 1. installProj.sh <tar.gz name> <apk name> - unpack and relocate artefacts ready for execution
 2. fixRunEnv.sh - ensure Nodejs has all required modules installed
