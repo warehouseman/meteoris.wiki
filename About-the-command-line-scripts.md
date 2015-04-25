@@ -21,5 +21,10 @@ The third script, **productionPackager.sh**, guides you through all the required
 #### Server side scripts
 **productionPackager.sh** uses Remote Procedure Calls (RPC) via Secure SHell (SSH) to install and start your application running.  It does not know anything about NGinx and SSL certificates nor will it help mess with settings of Nodejs or MongoDB,  You have to have done that already.   The three scripts are : 
 
-1. installProj.sh <tar.gz name> <apk name> - unpack and relocate artifacts ready for execution
-2. fixRunEnv.sh - 
+1. installProj.sh <tar.gz name> <apk name> - unpack and relocate artefacts ready for execution
+2. fixRunEnv.sh - ensure Nodejs has all required modules installed
+3. restartMeteor.sh - stops and restarts Meteor
+
+To prepare these scripts properly and **safely** for SSH/RPC you will need to understand how to configure high-privilege scripts for execution by low-privilege users.  In brief - edit `sudo` settings with `visudo` : 
+
+    yourself       ALL=(root) NOPASSWD: /home/meteor/restartMeteor.sh
