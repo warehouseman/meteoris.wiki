@@ -42,7 +42,7 @@ These three are grouped together in the diagrams as `{application identification
 
  - **public.APP_VERSION** ~ The version number to be used in GitHub versioning, Travis builds, etc. 
  - **public.ID** ~ The permanent, globally unique ID of your app, as explained in the Meteor documentation 
- - **public.PROJ_NAME** - The name of your project, which may, or may not, be the name of the containing `git` directory.  When deploying to production, the *.tar.gz file takes the name to of the directory, while the *.apk file takes the name specified here.
+ - **public.PROJ_NAME** - The name of your project, which may, or may not, be the name of the containing `git` directory.  When deploying to production, the `*.tar.gz` file takes the name to of the directory, while the `*.apk` file takes the name specified here.
 
 #####{android build settings}
 These four are grouped together in the Production Deployment diagram as 
@@ -54,13 +54,13 @@ These four are grouped together in the Production Deployment diagram as
 
 
 #####{android apk download location}
-Correctly, or incorrectly there is no `settings.json` parameter for this.  It defaults to ${public.PRODUCTION_MAIN_SERVER}/dnld/${public.PROJ_NAME}.apk
+Correctly, or incorrectly there is no `settings.json` parameter for this.  It defaults to ${**public.PRODUCTION_MAIN_SERVER**}/dnld/${**public.PROJ_NAME**}.apk
 
 #####public.PRODUCTION
 When developing, the command `devRun.sh`, will start Meteor running.  In that case, *public.PRODUCTION* should be set to `false` so that *public.DEVELOPMENT_MAIN_SERVER* and *DEVELOPMENT_MONGO_SERVER* are used.  When deploying, the command `productionPackager.sh`, will generate the two key files: `meteoris.tar.gz` and `Meteoris.apk`.  *public.PRODUCTION* should be set to `true` so that *public.PRODUCTION_MAIN_SERVER* and *PRODUCTION_MONGO_SERVER* are used.
 
 #####public.USE_MUGEN_GENERATOR
-When developing, you can execute `devRun.sh` with `public.USE_MUGEN_GENERATOR` set `false`, in order to stop `Mugen` from appearing in your application, eg. for demonstration purposes.  `productionPackager.sh` forces the setting to `false`, so that `Mugen` is never available to the public.
+When developing, you can execute `devRun.sh` with **public.USE_MUGEN_GENERATOR** set `false`, in order to stop `Mugen` from appearing in your application, eg. for demonstration purposes.  `productionPackager.sh` forces the setting to `false`, so that `Mugen` is never available to the public.
 
 #####public.PRODUCTION_MAIN_SERVER
 This is the URL of your public production server
@@ -72,16 +72,16 @@ This is the URL of your development server.  Defaults to `http://localhost:3000`
 This is the URL of the MongoDB server that you will use in production.  Since this setting is not a child of the `public` data structure, it is available to server-side code only.
 
 #####DEVELOPMENT_MONGO_SERVER
-This is the URL of the MongoDB server to use during development.  If you set it to null, meteor will use the default database at .meteor/local/db.
+This is the URL of the MongoDB server to use during development.  If you set it to null, meteor will use the default database at `.meteor/local/db`.
 
 #####BLOB_MONGO_SERVER
 This is an optional secondary Mongo database for oversized documents.  Set it the same as the main one, if you have no need of a separate server.
 
 #####BUILD_DIRECTORY
-The temporary directory you want `productionPackager.sh` to use when assembling your *.tar.gz and *.apk files.
+The temporary directory you want `productionPackager.sh` to use when assembling your `*.tar.gz` and `*.apk` files.
 
 #####DEBUG_MODE
-Doesn't do anything.  It can be used together with public.PRODUCTION, to facilitate hiding or showing selected artefacts when giving demonstrations.
+Doesn't do anything.  It can be used together with **public.PRODUCTION**, to facilitate hiding or showing selected artefacts when giving demonstrations.
 
 #####Mocha
 Activate or deactivate testing with Mocha and Velocity
