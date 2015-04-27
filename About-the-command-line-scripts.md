@@ -33,14 +33,16 @@ To prepare these scripts properly and **safely** for SSH/RPC you will need to un
 
 The diagrams below clarify the name/value elements of the settings.json file, in the contexts of Meteor development and Meteor deployment.  The lettered legend at the bottom of each image identifies either a single settings element (in upper case) or a group of settings elements (in italics).
 
+The Meteoris Javascript file that reads settings.json and instantiates the publicly visible values internally is `lib/applications/meteoris/configs/config.js`
+
 Here is the full reference for the name value pairs, with reference to their appearance in the two images:
 
 #####{application identification}
 These three are grouped together in the diagrams as `{application identification}` and are used in various places to correctly identify your application, eg. in  AtmosphereJS.  They are also required, along with the irreplaceable APK signing key, for building the Android APK file.
 
- - **public > APP_VERSION** ~ The version number to be used in GitHub versioning, Travis builds, etc. 
- - **public > ID** ~ The permanent globally unique ID of your app, as explained in the Meteor documentation 
- - **public > PROJ_NAME** - The name of your project, which may or may not be, the name of the containing `git` directory.  When deploying to production the *.tar.gz file takes the name to of the directory, while the *.apk file takes the name specified here.
+ - **public.APP_VERSION** ~ The version number to be used in GitHub versioning, Travis builds, etc. 
+ - **public.ID** ~ The permanent, globally unique ID of your app, as explained in the Meteor documentation 
+ - **public.PROJ_NAME** - The name of your project, which may, or may not, be the name of the containing `git` directory.  When deploying to production, the *.tar.gz file takes the name to of the directory, while the *.apk file takes the name specified here.
 
 #####{android build settings}
 These four are grouped together in the Production Deployment diagram as 
@@ -52,24 +54,30 @@ These four are grouped together in the Production Deployment diagram as
 
 
 #####{android apk download location}
-Correctly, or incorrectly there is no `settings.json` parameter for this.  It defaults to ${public > PRODUCTION_MAIN_SERVER}/dnld/Meteoris.apk
+Correctly, or incorrectly there is no `settings.json` parameter for this.  It defaults to ${public.PRODUCTION_MAIN_SERVER}/dnld/${public.PROJ_NAME}.apk
 
-#####public > PRODUCTION
-When developing, the command `devRun.sh`, will start Meteor.  *public > PRODUCTION* should be set to false so that *public > DEVELOPMENT_MAIN_SERVER* and *DEVELOPMENT_MONGO_SERVER* are used.  When deploying, the command `productionPackager.sh`, will generate the two key files: `meteoris.tar.gz` and `Meteoris.apk`.  *public > PRODUCTION* should be set to true so that *public > PRODUCTION_MAIN_SERVER* and *PRODUCTION_MONGO_SERVER* are used.
+#####public.PRODUCTION
+When developing, the command `devRun.sh`, will start Meteor.  *public.PRODUCTION* should be set to `false` so that *public.DEVELOPMENT_MAIN_SERVER* and *DEVELOPMENT_MONGO_SERVER* are used.  When deploying, the command `productionPackager.sh`, will generate the two key files: `meteoris.tar.gz` and `Meteoris.apk`.  *public.PRODUCTION* should be set to `true` so that *public.PRODUCTION_MAIN_SERVER* and *PRODUCTION_MONGO_SERVER* are used.
 
-**public > USE_MUGEN_GENERATOR**  When developing, you can execute `devRun.sh` with `public > USE_MUGEN_GENERATOR` 
+#####public.USE_MUGEN_GENERATOR
+When developing, you can execute `devRun.sh` with `public.USE_MUGEN_GENERATOR` set `false`, in order to stop `Mugen` from appearing in your application, eg. for demonstration purposes.  `productionPackager.sh` forces the setting to `false`, so that `Mugen` is never available to the public.
 
- - public > USE_MUGEN_GENERATOR
- - public > PRODUCTION_MAIN_SERVER
- - public > DEVELOPMENT_MAIN_SERVER
- - PRODUCTION_MONGO_SERVER
- - ZIPALIGN_PATH
- - ALIGNMENT
- - KEYSTORE_PATH
- - KEYSTORE_PWD
- - BUILD_DIRECTORY
- - BLOB_MONGO_SERVER
+#####public.PRODUCTION_MAIN_SERVER
+This is the URL of your public production server
+
+#####public.DEVELOPMENT_MAIN_SERVER
+This is the URL of your development server.  Defaults to `http://localhost:3000`
+
+#####PRODUCTION_MONGO_SERVER
+This is the URL of the MongoDB server you will use in production.  Existing outside the public data structure, it is available to server-side code only.
+
+#####DEVELOPMENT_MONGO_SERVER
+This is the URL of the MongoDB server to use during development.  If you set it to null, meteor will be use the default database at .meteor/local/db.
+
  - DEVELOPMENT_MONGO_SERVER
+ - BLOB_MONGO_SERVER
+
+ - BUILD_DIRECTORY
  - DEBUG_MODE
  - MOCHA
  - CUCUMBER
