@@ -57,7 +57,7 @@ These four are grouped together in the Production Deployment diagram as
 Correctly, or incorrectly there is no `settings.json` parameter for this.  It defaults to ${**public.PRODUCTION_MAIN_SERVER**}/dnld/${**public.PROJ_NAME**}.apk
 
 #####public.PRODUCTION
-When developing, the command `devRun.sh`, will start Meteor running.  In that case, *public.PRODUCTION* should be set to `false` so that *public.DEVELOPMENT_MAIN_SERVER* and *DEVELOPMENT_MONGO_SERVER* are used.  When deploying, the command `productionPackager.sh`, will generate the two key files: `meteoris.tar.gz` and `Meteoris.apk`.  *public.PRODUCTION* should be set to `true` so that *public.PRODUCTION_MAIN_SERVER* and *PRODUCTION_MONGO_SERVER* are used.
+When developing, the command `devRun.sh`, will start Meteor running.  In that case, **public.PRODUCTION** should be set to `false` so that **public.DEVELOPMENT_MAIN_SERVER** and **DEVELOPMENT_MONGO_SERVER** are used.  When deploying, the command `productionPackager.sh`, will generate the two key files: `meteoris.tar.gz` and `Meteoris.apk`.  **public.PRODUCTION** should be set to `true` so that **public.PRODUCTION_MAIN_SERVER** and **PRODUCTION_MONGO_SERVER** are used.
 
 #####public.USE_MUGEN_GENERATOR
 When developing, you can execute `devRun.sh` with **public.USE_MUGEN_GENERATOR** set `false`, in order to stop `Mugen` from appearing in your application, eg. for demonstration purposes.  `productionPackager.sh` forces the setting to `false`, so that `Mugen` is never available to the public.
