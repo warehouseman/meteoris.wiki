@@ -35,7 +35,7 @@ The diagrams below clarify the name/value elements of the settings.json file, in
 
 The Meteoris Javascript file that reads settings.json and instantiates the publicly visible values internally is `lib/applications/meteoris/configs/config.js`
 
-Here is the full reference for the name value pairs, with reference to their appearance in the two images:
+Here is the full explanation for the name value pairs, with reference to their appearance in the two images:
 
 #####{application identification}
 These three are grouped together in the diagrams as `{application identification}` and are used in various places to correctly identify your application, eg. in  AtmosphereJS.  They are also required, along with the irreplaceable APK signing key, for building the Android APK file.
