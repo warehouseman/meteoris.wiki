@@ -57,7 +57,7 @@ These four are grouped together in the Production Deployment diagram as
 Correctly, or incorrectly there is no `settings.json` parameter for this.  It defaults to ${public.PRODUCTION_MAIN_SERVER}/dnld/${public.PROJ_NAME}.apk
 
 #####public.PRODUCTION
-When developing, the command `devRun.sh`, will start Meteor.  *public.PRODUCTION* should be set to `false` so that *public.DEVELOPMENT_MAIN_SERVER* and *DEVELOPMENT_MONGO_SERVER* are used.  When deploying, the command `productionPackager.sh`, will generate the two key files: `meteoris.tar.gz` and `Meteoris.apk`.  *public.PRODUCTION* should be set to `true` so that *public.PRODUCTION_MAIN_SERVER* and *PRODUCTION_MONGO_SERVER* are used.
+When developing, the command `devRun.sh`, will start Meteor running.  In that case, *public.PRODUCTION* should be set to `false` so that *public.DEVELOPMENT_MAIN_SERVER* and *DEVELOPMENT_MONGO_SERVER* are used.  When deploying, the command `productionPackager.sh`, will generate the two key files: `meteoris.tar.gz` and `Meteoris.apk`.  *public.PRODUCTION* should be set to `true` so that *public.PRODUCTION_MAIN_SERVER* and *PRODUCTION_MONGO_SERVER* are used.
 
 #####public.USE_MUGEN_GENERATOR
 When developing, you can execute `devRun.sh` with `public.USE_MUGEN_GENERATOR` set `false`, in order to stop `Mugen` from appearing in your application, eg. for demonstration purposes.  `productionPackager.sh` forces the setting to `false`, so that `Mugen` is never available to the public.
@@ -69,19 +69,28 @@ This is the URL of your public production server
 This is the URL of your development server.  Defaults to `http://localhost:3000`
 
 #####PRODUCTION_MONGO_SERVER
-This is the URL of the MongoDB server you will use in production.  Existing outside the public data structure, it is available to server-side code only.
+This is the URL of the MongoDB server you will use in production.  Since this setting is not a child of the `public` data structure, it is available to server-side code only.
 
 #####DEVELOPMENT_MONGO_SERVER
 This is the URL of the MongoDB server to use during development.  If you set it to null, meteor will be use the default database at .meteor/local/db.
 
- - DEVELOPMENT_MONGO_SERVER
- - BLOB_MONGO_SERVER
+#####BLOB_MONGO_SERVER
+This is an optional secondary Mongo database for oversized documents,  Set it the same as main one, if you have no need of a separate server.
 
- - BUILD_DIRECTORY
- - DEBUG_MODE
- - MOCHA
- - CUCUMBER
+#####BUILD_DIRECTORY
+The temporary directory you want `productionPackager.sh` to use when assembling your *.tar.gz and *.apk files.
 
+#####DEBUG_MODE
+Doesn't do anything.  It can be used together with public.PRODUCTION, to facilitate hiding or showing selected artefacts when giving demonstrations.
+
+#####Mocha
+Activate or deactivate testing with Mocha and Velocity
+
+#####Cucumber
+Activate or deactivate testing with Cucumber and Velocity
+
+#### Development environment
 ![Development Environment](http://i.imgur.com/mdLoJZm.png)
 
+#### Production environment
 ![Deployment Environment](http://i.imgur.com/vUeJirW.png)
