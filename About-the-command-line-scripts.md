@@ -16,7 +16,7 @@ The latter two scripts use functions from the first one: **utilsJson.sh**, to ob
 
 The second script, **devRun.sh**, executes `meteor  --settings=settings.json`, but first it adjusts your execution environment accordingly to meet any special criteria you specify in settings.json, eg to use Cucumber &/or Mocha testing with Velocity.
 
-The third script, **productionPackager.sh**, guides you through all the required steps to make an apk file ready for deployment to the Google Play Store, or to host an _unauthenticated app_ for download from your own server. Moreover, it builds a _tar.gz_ of your project ready for you to upload to your server host.
+The third script, **productionPackager.sh**, guides you through all the required steps to make an apk file ready for deployment to the [Google Play Store](https://play.google.com/), or to host an _unauthenticated app_ for download from your own server. Moreover, it builds a _tar.gz_ of your project ready for you to upload to your server host.
 
 #### Server side scripts
 **productionPackager.sh** uses Remote Procedure Calls (RPC) via Secure SHell (SSH) to install and start your application running.  It does not know anything about NGinx and SSL certificates nor will it help mess with settings of Nodejs or MongoDB,  You have to have done that already.   The [three scripts](https://gist.github.com/martinhbramwell/1e95dab33a03174f8cef) are : 
@@ -38,7 +38,7 @@ The Meteoris Javascript file that reads settings.json and instantiates the publi
 Here is the full explanation for the name value pairs, with reference to their appearance in the two images:
 
 #####{application identification}
-These three are grouped together in the diagrams as `{application identification}` and are used in various places to correctly identify your application, eg. in  AtmosphereJS.  They are also required, along with the irreplaceable APK signing key, for building the Android APK file.
+These three are grouped together in the diagrams as `{application identification}` and are used in various places to correctly identify your application, eg. in  [AtmosphereJS](https://atmospherejs.com/).  They are also required, along with the irreplaceable APK signing key, for building the Android APK file.
 
  - **public.APP_VERSION** ~ The version number to be used in GitHub versioning, Travis builds, etc. 
  - **public.ID** ~ The permanent, globally unique ID of your app, as explained in the Meteor documentation 
