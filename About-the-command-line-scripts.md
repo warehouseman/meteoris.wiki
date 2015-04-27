@@ -28,3 +28,38 @@ The third script, **productionPackager.sh**, guides you through all the required
 To prepare these scripts properly and **safely** for SSH/RPC you will need to understand how to configure high-privilege scripts for execution by low-privilege users.  In brief - edit `sudo` settings with `visudo` : 
 
     yourself       ALL=(root) NOPASSWD: /home/meteor/restartMeteor.sh
+
+#### setting.json
+
+The diagrams below clarify the name/value elements of the settings.json file in the contexts of Meteor development and Meteor deployment.  The lettered legend at the bottom of each image identifies either a single settings element (in upper case) or a group of settings elements (in italics).
+
+Here is the full reference for the name value pairs with reference to their appearance in the images
+
+**{application identification}**  These three are grouped together in the diagrams as `{application identification}`, and are used in various places to correctly identify your application, eg. in  AtmosphereJS.  They are also required, along with the irreplaceable APK signing key, for building the Android APK file.
+
+ - public > APP_VERSION
+ - public > ID
+ - public > PROJ_NAME
+
+**`public > `PRODUCTION**  When developing, the command `devRun.sh`, will start Meteor.  `public > PRODUCTION` should be set to false so that `public > DEVELOPMENT_MAIN_SERVER` and `DEVELOPMENT_MONGO_SERVER` are used.  When deploying, the command `productionPackager.sh`, will generate the two key files: `meteoris.tar.gz` and `Meteoris.apk`.  `public > PRODUCTION` should be set to true so that `public > PRODUCTION_MAIN_SERVER` and `PRODUCTION_MONGO_SERVER` are used.
+
+**public > USE_MUGEN_GENERATOR**  When developing, you can execute `devRun.sh` with `public > USE_MUGEN_GENERATOR` 
+
+ - public > USE_MUGEN_GENERATOR
+ - public > PRODUCTION_MAIN_SERVER
+ - public > DEVELOPMENT_MAIN_SERVER
+ - PRODUCTION_MONGO_SERVER
+ - ZIPALIGN_PATH
+ - ALIGNMENT
+ - KEYSTORE_PATH
+ - KEYSTORE_PWD
+ - BUILD_DIRECTORY
+ - BLOB_MONGO_SERVER
+ - DEVELOPMENT_MONGO_SERVER
+ - DEBUG_MODE
+ - MOCHA
+ - CUCUMBER
+
+![Development Environment](http://i.imgur.com/mdLoJZm.png)
+
+![Deployment Environment](http://i.imgur.com/vUeJirW.png)
